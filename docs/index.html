@@ -141,6 +141,9 @@ footer{border-top:1px solid var(--line);padding:20px 32px 36px;color:var(--ink-2
   max-width:1200px;margin:0 auto;}
 footer a{text-decoration:underline;}
 </style>
+<!-- Privacy-friendly analytics: GoatCounter is cookieless and stores no personal data
+     (no cookies, no fingerprinting, no IP storage). Site code: scsj. -->
+<script data-goatcounter="https://scsj.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -1694,6 +1697,39 @@ document.getElementById('prov-county-filter').addEventListener('change',function
   window._mapLoadData=loadMapData;
 })();
 // END MAP TAB JS
+</script>
+<script>
+// Anonymous usage counts only: which tab, button, sort or county is clicked.
+// Nothing here identifies a person, and no cookies or local storage are used.
+(function(){
+  function send(name){
+    try{
+      if(window.goatcounter&&window.goatcounter.count){
+        window.goatcounter.count({path:'click/'+name,title:name,event:true});
+      }
+    }catch(e){}
+  }
+  const slug=t=>String(t||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  document.addEventListener('click',function(e){
+    const el=e.target;
+    if(!el||!el.closest)return;
+    let n;
+    if(n=el.closest('.tab-btn'))            send('tab/'+(n.dataset.tab||slug(n.textContent)));
+    else if(n=el.closest('.map-toggle'))    send('map-metric/'+(n.dataset.metric||slug(n.textContent)));
+    else if(n=el.closest('.download-btn'))  send('download/'+(n.id||slug(n.textContent)));
+    else if(n=el.closest('table.data-table th')){
+      const t=n.closest('table');
+      send('sort/'+(t&&t.id||'table')+'/'+(n.dataset.col||slug(n.textContent)));
+    }
+    else if(n=el.closest('#map-county-goto')) send('map/view-county-in-tabs');
+    else if(n=el.closest('#tab-map svg g'))   send('map/county-click');
+  },true);
+  document.addEventListener('change',function(e){
+    const el=e.target;
+    if(el&&el.classList&&el.classList.contains('county-select'))
+      send('county-filter/'+(el.id||'select')+'/'+(el.value?'county':'statewide'));
+  },true);
+})();
 </script>
 </body>
 </html>
