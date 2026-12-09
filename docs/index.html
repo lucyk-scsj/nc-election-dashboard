@@ -57,8 +57,10 @@ header{
 #tab-recap:not(.hide-dnv) .dnv-note{display:inline;}
 .mix-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:11px;}
 .mix-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;}
-.mix-bar{display:flex;width:170px;height:12px;background:#EDEAE7;border-radius:2px;overflow:hidden;}
-.mix-bar span{display:block;height:100%;}
+.mix-bar{display:flex;width:170px;height:12px;background:#EDEAE7;border-radius:2px;}
+.mix-bar span{display:block;height:100%;flex:none;position:relative;}
+.mix-bar span:hover{outline:1px solid var(--ink);z-index:6;}
+.mix-bar span:hover::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 6px);right:0;background:var(--ink);color:#fff;font-size:11px;font-family:'Inter',sans-serif;line-height:1.3;padding:5px 8px;border-radius:3px;white-space:nowrap;pointer-events:none;}
 .tab-panel{display:none;}
 dl.glossary{margin:0;display:grid;grid-template-columns:220px 1fr;gap:14px 24px;font-size:12px;line-height:1.6;}
 dl.glossary dt{font-weight:600;color:var(--ink);}
@@ -241,18 +243,12 @@ footer a{text-decoration:underline;}
       <button class="download-btn" id="recap-dnv-toggle" style="margin-top:10px">Show “did not vote” column</button>
     </div>
       <section class="section">
-        <div class="section-head"><h2>By race</h2></div>
-        <div class="table-wrap"><table class="data-table" id="recap-race-table">
-          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
+        <div class="section-head"><h2>By race and ethnicity</h2></div>
+        <div class="table-wrap"><table class="data-table" id="recap-raceeth-table">
+          <thead><tr><th>Race / ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
-      </section>
-      <section class="section">
-        <div class="section-head"><h2>By ethnicity</h2></div>
-        <div class="table-wrap"><table class="data-table" id="recap-ethnicity-table">
-          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
-          <tbody></tbody>
-        </table></div>
+        <p style="font-size:11px;color:var(--ink-2);margin-top:8px;line-height:1.5">Anyone marked Hispanic or Latino is counted in that row, whatever their race. Everyone else is grouped by race as non-Hispanic, which includes voters whose ethnicity is undesignated.</p>
       </section>
       <section class="section">
         <div class="section-head"><h2>By age group</h2></div>
@@ -1346,23 +1342,23 @@ function renderRecapTab(latest){
   const lc=new Set(['or','of']);
   const pretty=k=>String(k).toLowerCase().split(' ').map((w,i)=>(i&&lc.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
   const cell=(n,d)=>d?`<span title="${fmt(n)} voters">${pf(n/d*100)}</span>`:'—';
-  const make=(id,group,labelFn)=>{
+  const make=(id,group,labelFn,tierFn)=>{
     const tbody=document.querySelector('#recap-'+id+'-table tbody');
     if(!tbody)return;
     const regG=reg[group]||{}, hG=hist[group]||{};
-    const rows=Object.keys(regG).sort((a,b)=>regG[b]-regG[a]);
+    const rows=Object.keys(regG).sort((a,b)=>((tierFn?tierFn(a)-tierFn(b):0)||regG[b]-regG[a]));
     tbody.innerHTML=rows.map(k=>{
       const d=regG[k]||0, m=hG[k]||{};
       const mail=m.mail||0, early=m.early||0, eday=m.election_day||0, other=m.provisional_other||0;
       const voted=mail+early+eday+other, dnv=Math.max(d-voted,0);
       const w=n=>d?Math.min(n/d*100,100).toFixed(2):0;
-      const bar=`<div class="mix-bar" title="${d?pf(voted/d*100):'—'} voted"><span style="width:${w(mail)}%;background:var(--indigo-fill)"></span><span style="width:${w(early)}%;background:var(--teal-fill)"></span><span style="width:${w(eday)}%;background:var(--gold)"></span><span style="width:${w(other)}%;background:var(--brick-fill)"></span></div><span style="display:none">${d?(voted/d*100).toFixed(2):0}</span>`;
+      const seg=(n,color,name)=>`<span data-tip="${name}: ${d?pf(n/d*100):'—'} (${fmt(n)} voters)" style="width:${w(n)}%;${n?'min-width:2px;':''}background:${color}"></span>`;
+      const bar=`<div class="mix-bar">${seg(mail,'var(--indigo-fill)','Absentee by mail')}${seg(early,'var(--teal-fill)','In-person early')}${seg(eday,'var(--gold)','Election Day')}${seg(other,'var(--brick-fill)','Provisional / other')}</div><span style="display:none">${d?(voted/d*100).toFixed(2):0}</span>`;
       return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td>${bar}</td><td class="dnv">${cell(dnv,d)}</td></tr>`;
     }).join('')||'<tr><td colspan="8">No data yet.</td></tr>';
     makeSortable('recap-'+id+'-table');
   };
-  make('race','race');
-  make('ethnicity','ethnicity');
+  make('raceeth','race_ethnicity',k=>k,k=>k==='Hispanic or Latino'?1:0);
   make('age','age');
   make('party','party',k=>({DEM:'Democratic',REP:'Republican',UNA:'Unaffiliated',LIB:'Libertarian',GRE:'Green'})[k]||k);
 }

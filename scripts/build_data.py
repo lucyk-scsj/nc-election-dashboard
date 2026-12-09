@@ -689,10 +689,24 @@ def _normalize_stats(df):
     df["race"]      = df["race_code"].map(REG_RACE).fillna("UNDESIGNATED").str.upper()
     df["ethnicity"] = df["ethnic_code"].map(REG_ETHNIC).fillna("UNDESIGNATED").str.upper()
     df["age_group"] = df["age"].astype(str).str.strip()
+    nh = df["race_code"].map(REG_RACE).fillna("UNDESIGNATED").map(
+        lambda r: RACE_DISPLAY.get(r, r.title()) + ", non-Hispanic")
+    df["race_eth"] = nh.where(df["ethnic_code"].astype(str).str.strip().str.upper() != "HL",
+                              HISPANIC_LABEL)
     return df
 
 
-STAT_GROUPS = {"race": "race", "ethnicity": "ethnicity",
+# Combined race + ethnicity: anyone marked Hispanic or Latino is one group, whatever their
+# race. Everyone else is grouped by race as "non-Hispanic", which includes voters whose
+# ethnicity is undesignated.
+RACE_DISPLAY = {"WHITE": "White", "BLACK or AFRICAN AMERICAN": "Black or African American",
+                "ASIAN": "Asian", "INDIAN AMERICAN or ALASKA NATIVE": "American Indian or Alaska Native",
+                "TWO or MORE RACES": "Two or more races",
+                "NATIVE HAWAIIAN or PACIFIC ISLANDER": "Native Hawaiian or Pacific Islander",
+                "OTHER": "Other", "UNDESIGNATED": "Undesignated race"}
+HISPANIC_LABEL = "Hispanic or Latino"
+
+STAT_GROUPS = {"race": "race", "ethnicity": "ethnicity", "race_ethnicity": "race_eth",
                "age": "age_group", "party": "party"}
 
 
