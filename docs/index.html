@@ -47,6 +47,18 @@ header{
   transition:color .15s,border-color .15s;white-space:nowrap;}
 .tab-btn:hover{color:var(--ink);}
 .tab-btn.active{color:var(--ink);border-bottom-color:var(--ink);}
+.narr-list{margin:0 0 4px 18px;font-size:13px;line-height:1.6;}
+.narr-list li{margin-bottom:8px;}
+.narr-list .narr-list{margin-top:6px;}
+.narr-p{font-size:13px;line-height:1.6;margin:0 0 10px;}
+.narr-h{font-size:11px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);margin:14px 0 8px;font-weight:500;}
+#tab-recap.hide-dnv .dnv{display:none;}
+.dnv-note{display:none;}
+#tab-recap:not(.hide-dnv) .dnv-note{display:inline;}
+.mix-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:11px;}
+.mix-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;}
+.mix-bar{display:flex;width:170px;height:12px;background:#EDEAE7;border-radius:2px;overflow:hidden;}
+.mix-bar span{display:block;height:100%;}
 .tab-panel{display:none;}
 dl.glossary{margin:0;display:grid;grid-template-columns:220px 1fr;gap:14px 24px;font-size:12px;line-height:1.6;}
 dl.glossary dt{font-weight:600;color:var(--ink);}
@@ -178,49 +190,81 @@ footer a{text-decoration:underline;}
 <!-- ── NARRATIVE (placeholder) ──────────────────────────────── -->
 <div id="tab-narrative" class="tab-panel active">
   <main>
-    <section class="section">
-      <div class="section-head"><h2>Today's narrative</h2><span class="section-note">daily toplines</span></div>
-      <div class="panel" id="narrative-body">
-        <!-- PLACEHOLDER: replace this block with the output of the daily narrative script. -->
-        <p style="font-size:14px;color:var(--ink-2);margin:0 0 10px"><strong>Daily toplines will appear here.</strong></p>
-        <p style="font-size:12px;color:var(--ink-2);margin:0">This page will summarize the day's key numbers in plain language, so you can see what changed without digging through the other tabs.</p>
-      </div>
-    </section>
+<div id="narrative-body">
+<!-- NARRATIVE PLACEHOLDER: early-voting recap, pasted in as static text.
+     Replace the contents of #narrative-body with the daily narrative script's output. -->
+<section class="section">
+<div class="section-head"><h2>Early voting is over</h2><span class="section-note">final recap, days 1–17</span></div>
+<div class="panel narr"><p class="narr-p">2,726,325 North Carolinians voted early over the 17 days, +715,435 (+35.6%) compared to 2022’s 2,010,890.</p></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>The final two days</h2><span class="section-note">Friday 10/30 &amp; Saturday 10/31/2026 vs. Friday 11/4 &amp; Saturday 11/5/2022</span></div>
+<div class="panel narr"><ul class="narr-list"><li><strong>Friday:</strong> 255,643 voters vs 212,679 in 2022, +42,964 (+20.2%). That was 2026’s busiest day by far, 51,983 more than the previous high (203,660 on Monday 10/19). Turnout jumped 28.9% from Thursday, a little less than 2022’s final-Friday jump (35.3%).</li><li><strong>Saturday (Halloween):</strong> 194,970 voters vs 169,019, +25,951 (+15.4%). All 100 counties were open both years. It was the smallest daily gain of the 17 days, but still well above 2022.</li><li><strong>Combined:</strong> 450,613 vs 381,698 for the final two days, +68,915 (+18.1%). Top 5 by raw gain: Mecklenburg +11,912 (+31.2%), Wake +11,322 (+26.4%), Forsyth +3,301 (+24.3%), Union +2,816 (+28.2%) and Cabarrus +2,714 (+39.0%).</li><li><strong>Counties below 2022:</strong><ul class="narr-list"><li>Friday: 9 counties, 1 of them by 10% or more: Graham -49 (-18.8%).</li><li>Saturday: 15 counties, 4 of them by 10% or more: Yancey -142 (-30.1%), Orange -584 (-15.0%), Person -129 (-14.8%) and Pamlico -34 (-14.2%). Guilford -390 (-4.2%) was the only one of the 10 largest counties below 2022 on Saturday.</li></ul></li><li><strong>Party:</strong> Unaffiliated voters cast the most ballots on both days, as they did on each of the final four days. Over Friday and Saturday:<ul class="narr-list"><li>Unaffiliated: +37.8% (167,889 vs 121,832)</li><li>Republicans: +11.4% (130,683 vs 117,355)</li><li>Democrats: +6.3% (149,969 vs 141,051)</li></ul></li><li><strong>Younger voters showed up at the end.</strong> Friday was the biggest day of the period for voters 18–25 (26,164), voters 26–40 (56,833) and Hispanic voters (11,395). Voters under 41 were 33.8% of the final two days’ voters, compared with 29.5% in 2022’s final two days.</li><li><strong>The lagging counties:</strong> Gates +85 (+4.0%) and Alleghany +10 (+0.3%) both moved above 2022 over the final two days, as Friday’s email suggested they might. Alexander and Columbus did not (see below).</li></ul></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Early voting recap</h2><span class="section-note">days 1–17</span></div>
+<div class="panel narr"><h3 class="narr-h">The big picture</h3><ul class="narr-list"><li><strong>Statewide:</strong> 2,726,325 voters vs 2,010,890 in 2022, +715,435 (+35.6%). That’s 34.5% of the state’s 7,900,954 registered voters.</li><li><strong>Pace:</strong> 2026 passed 2022’s entire 17-day total on Day 14 (Wednesday 10/28), with three days to spare.</li><li><strong>Voters came out earlier this year.</strong> The gain over 2022 was largest at the start and narrowed as the period went on:</li></ul><div class="table-wrap" style="max-width:360px;margin:10px 0 14px"><table class="data-table"><thead><tr><th>Days</th><th>Change vs 2022</th></tr></thead><tbody>
+<tr><td>1–5</td><td>+48.1%</td></tr><tr><td>6–11</td><td>+37.8%</td></tr><tr><td>12–15</td><td>+34.7%</td></tr><tr><td>16–17</td><td>+18.1%</td></tr></tbody></table></div><ul class="narr-list"><li>The first eight days were 44.6% of 2026’s early vote, compared with 42.0% in 2022. The final two days were 16.5% of 2026’s early vote, compared with 19.0% in 2022.</li><li><strong>98 of 100 counties finished above 2022.</strong> The two that didn’t: Alexander -1,261 (-12.9%) and Columbus -457 (-4.5%). Both lost a bit of ground over the final two days: their raw deficits grew (Alexander from -1,185, Columbus from -422) even as their percentage gaps narrowed.</li><li><strong>Top 5 by raw gain:</strong> Wake +114,919 (+52.4%), Mecklenburg +100,434 (+53.7%), Guilford +39,930 (+39.5%), Durham +32,901 (+41.2%) and Forsyth +30,128 (+40.7%).</li><li><strong>The 10 largest counties:</strong> all 10 finished above 2022, a combined +406,486 (+44.3%). New Hanover +14,996 (+28.8%) had the smallest gain. Together, these counties cast 48.6% of all early votes, compared with 45.6% in 2022.</li><li><strong>Biggest percentage gains</strong> (counties with at least 2,000 early voters in 2022): Cabarrus +18,219 (+56.2%), Mecklenburg +100,434 (+53.7%) and Wake +114,919 (+52.4%).</li><li><strong>Share of registered voters who voted early:</strong><ul class="narr-list"><li>Highest: Chatham 49.9%, Orange 46.1% and Durham 44.5%</li><li>Lowest: Robeson 21.4%, Currituck 22.1% and Onslow 22.9%</li></ul></li></ul></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Party breakdown</h2><span class="section-note">days 1–17</span></div>
+<div class="panel narr"><ul class="narr-list"><li><strong>Democrats:</strong> 1,043,742 early voters, 38.3% of early voters vs 29.7% of registered voters (+8.6 percentage points); +37.8% compared to 2022 (757,267)</li><li><strong>Republicans:</strong> 719,589 early voters, 26.4% of early voters vs 29.5% of registered voters (-3.1 points); +11.2% compared to 2022 (647,298)</li><li><strong>Unaffiliated:</strong> 954,574 early voters, 35.0% of early voters vs 40.1% of registered voters (-5.1 points); +58.9% compared to 2022 (600,819)</li></ul><h3 class="narr-h">The trend over the period</h3><ul class="narr-list"><li>Democrats cast the most ballots on each of the first 13 days, and Unaffiliated voters on each of the final four. Democrats’ daily gain over 2022 trended down over the period, from +80.0% on Day 1 to +1.2% on the final Saturday, and it fell on each of the final six days (from +43.6% on Day 12).</li><li>Republicans had the smallest gain of the three groups overall, but their share of each day’s voters rose from 19.9% on Day 1 to about 30% for much of the final week. They passed their entire 2022 early vote on Friday.</li></ul></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Demographics</h2><span class="section-note">days 1–17</span></div>
+<div class="panel narr"><p class="narr-p">Share of early voters vs share of registered voters (final, in percentage points):</p><ul class="narr-list"><li><strong>Race:</strong> Non-Hispanic White +3.1, Non-Hispanic Black +2.3, Hispanic -1.3, Asian -0.2, Native American -0.2, Non-Hispanic Other -3.7</li><li><strong>Age:</strong> Over 65 +13.4, 41–65 +2.6, 18–25 -5.7, 26–40 -10.3</li><li><strong>Gender:</strong> Female +4.0, Male -0.7, Undesignated -3.2</li></ul><p class="narr-p">The over-65 gap shrank 3.57 points over the final two days alone, as younger voters turned out late.</p><h3 class="narr-h">Compared with 2022</h3><ul class="narr-list"><li><strong>Black voters:</strong> 584,286 vs 383,649 (+52.3%), raising their share of early voters from 19.1% to 21.4%. Registered Black voters voted early at a higher rate than registered white voters: 38.7% vs 36.2%. That reverses the pattern in 2022 (25.5% vs 30.2%, using 2022’s slightly different race categories) and in 2024 (50.0% vs 58.3%).</li><li><strong>Hispanic voters:</strong> 94,184 vs 30,258 (+211.3%), more than triple, raising their share from 1.5% to 3.5%. 25.3% of registered Hispanic voters voted early.</li><li><strong>Asian voters:</strong> 44,840 vs 21,656 (+107.1%), more than double.</li><li><strong>White voters:</strong> 1,784,425 vs 1,445,035 (+23.5%). Their share of early voters fell from 71.9% to 65.5%.</li><li><strong>Younger voters:</strong><ul class="narr-list"><li>Voters 18–25: 192,272 vs 98,854 (+94.5%), nearly double.</li><li>Voters 26–40: 406,281 vs 253,340 (+60.4%).</li><li>Together, voters under 41 went from 17.5% of early voters in 2022 to 22.0% in 2026.</li></ul></li><li><strong>Older voters:</strong><ul class="narr-list"><li>Voters over 65: 1,026,037 vs 767,403 (+33.7%).</li><li>Voters 41–65: 1,101,735 vs 891,293 (+23.6%).</li></ul></li><li>Every party, race and age group we track topped its entire 2022 early vote. Republicans were the last to get there, on Friday, and finished at 111% of their 2022 total.</li></ul></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Sunday-cut counties: final summary</h2><span class="section-note">days 1–17</span></div>
+<div class="panel narr"><ul class="narr-list"><li><strong>Overall:</strong> the 23 counties that cut Sunday voting finished +130,978 (+30.8%) over 2022, compared with +584,457 (+36.9%) for the rest of the state, a gap of 6.1 percentage points.</li><li>Nearly all of that gap comes from the two Sundays.</li><li>On the 15 days that weren’t Sundays, the cut counties were +35.1% vs +36.3% for the rest of the state, a gap of 1.2 points.</li><li>These counties had no Sunday voting on either Sunday this year. On the same Sundays in 2022, they cast 13,574 votes: 6,034 in 14 counties on the first Sunday and 7,540 in 17 counties on the second.</li><li><strong>How the gap moved over the period:</strong><ul class="narr-list"><li>The cut counties started behind: 11.6 points after Day 1, before any Sunday.</li><li>The gap widened to 18.5 points after the first Sunday and was 14.3 after the second.</li><li>It then narrowed steadily, as the cut counties outpaced the rest of the state over the final week (Days 12–17: +30.5% vs +27.3%).</li></ul></li><li><strong>Saturdays:</strong> across all three Saturdays, the cut counties outpaced the rest of the state (+37.3% vs +28.8%). That may reflect some voters shifting to other days, but county totals can’t show what individual voters did.</li><li><strong>County results:</strong><ul class="narr-list"><li>Columbus -457 (-4.5%) was the only cut county to finish below 2022, followed by Bladen +364 (+5.5%) and Pasquotank +938 (+10.9%).</li><li>At the other end, Cabarrus +18,219 (+56.2%) had the biggest percentage gain of any county with at least 2,000 early voters in 2022.</li><li>Chatham, another cut county, had the highest share of registered voters who voted early (49.9%).</li></ul></li><li><strong>Caveat:</strong> these counties differ from the rest of the state in other ways, including region, size and who lives there, so these comparisons show what coincided with the Sunday cuts, not what the cuts caused.</li></ul></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Notable numbers from the early voting period</h2><span class="section-note">days 1–17</span></div>
+<div class="panel narr"><ul class="narr-list"><li>Friday 10/30’s 255,643 voters made it the busiest single day of early voting in either year, beating 2022’s busiest day (212,679, its final Friday) by 42,964.</li><li>2026 had three days above 200,000 voters (Days 1, 5 and 16); 2022 had one.</li><li>Unaffiliated voters cast 954,574 early ballots, more than any party cast in 2022’s early voting. That includes Democrats, who led 2022 with 757,267.</li><li>On Day 1, Black turnout nearly doubled from 2022’s first day (52,843 vs 26,551). Black voters were 26.0% of all Day 1 voters, and Day 1 was their biggest day of the period.</li><li>Hispanic voters finished at 311% of their 2022 early vote, Asian voters at 207% and voters 18–25 at 195%.</li><li>The final Saturday was the only day of the 17 when Republicans grew faster than Democrats compared with 2022 (+13.7% vs +1.2%).</li><li>Mecklenburg finished with a slightly bigger percentage gain than Wake (+53.7% vs +52.4%), while Wake had the bigger raw gain (+114,919 vs +100,434).</li><li>Hyde, one of the state’s smallest counties, had the biggest percentage gain of any county: +355 (+77.0%), or 816 votes vs 461.</li><li>67 counties beat 2022 on every day both years had early voting.</li><li>In Chatham, nearly half of all registered voters (49.9%) voted early.</li></ul><p class="narr-p"><strong>Data note:</strong> Day 15 was revised from 194,087 to 198,366 voters (+4,279), moving that day from +23.5% to +26.2% vs 2022. Recent days have each been revised up by roughly 2,700–4,300 votes the next morning. So Friday’s and Saturday’s numbers, and the final total, may still rise a bit as the last county uploads come in.</p></div>
+</section>
+</div>
   </main>
 </div>
 
-
 <!-- ── WHO VOTED HOW (recap) ─────────────────────────────────── -->
-<div id="tab-recap" class="tab-panel">
+<div id="tab-recap" class="tab-panel hide-dnv">
   <main>
     <div class="panel" style="margin:16px 0 24px">
       <p style="font-size:12px;color:var(--ink-2);margin:0;line-height:1.6" id="recap-note">No data yet. This tab fills in after the next data update.</p>
+      <div class="mix-legend" id="recap-legend">
+        <span><i style="background:var(--indigo-fill)"></i>Absentee by mail</span>
+        <span><i style="background:var(--teal-fill)"></i>In-person early</span>
+        <span><i style="background:var(--gold)"></i>Election Day</span>
+        <span><i style="background:var(--brick-fill)"></i>Provisional / other</span>
+        <span style="color:var(--ink-2)">Unfilled space = registered voters with no vote on record</span>
+      </div>
+      <button class="download-btn" id="recap-dnv-toggle" style="margin-top:10px">Show “did not vote” column</button>
     </div>
       <section class="section">
         <div class="section-head"><h2>By race</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-race-table">
-          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By ethnicity</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-ethnicity-table">
-          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By age group</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-age-table">
-          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By party</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-party-table">
-          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
@@ -1264,6 +1308,13 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
   });
 });
 
+// ── recap: show/hide "did not vote" ────────────────────────────────────────
+document.getElementById('recap-dnv-toggle').addEventListener('click',function(){
+  const tab=document.getElementById('tab-recap');
+  const hidden=tab.classList.toggle('hide-dnv');
+  this.textContent=hidden?'Show “did not vote” column':'Hide “did not vote” column';
+});
+
 // ── county filters ────────────────────────────────────────────────────────────
 document.getElementById('mail-county-filter').addEventListener('change',function(){
   renderMailTab(this.value);
@@ -1289,11 +1340,12 @@ function renderRecapTab(latest){
     +`${fmt(hist.total_voted)} of ${fmt(reg.total)} registered voters (${pf(reg.total?hist.total_voted/reg.total*100:0)}) voted. `
     +`<strong>Early</strong> includes early curbside. <strong>Election Day</strong> includes curbside. `
     +`<strong>Provisional / other</strong> covers provisional and transfer ballots. `
-    +`<strong>Did not vote</strong> is registered voters with no vote on record. It includes everyone on the rolls, including inactive registrants. `
-    +`Registered voters are as of ${reg.as_of||'Election Day'}; vote history is as of ${hist.as_of||'—'}.`;
+    +`Hover a percentage to see the number of voters. `
+    +`Registered voters are as of ${reg.as_of||'Election Day'}; vote history is as of ${hist.as_of||'—'}. `
+    +`<span class="dnv-note">The “did not vote” column includes everyone on the rolls, including inactive registrants.</span>`;
   const lc=new Set(['or','of']);
   const pretty=k=>String(k).toLowerCase().split(' ').map((w,i)=>(i&&lc.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
-  const cell=(n,d)=>d?`${pf(n/d*100)} <span style="color:var(--ink-2);font-size:10px">(${fmt(n)})</span>`:'—';
+  const cell=(n,d)=>d?`<span title="${fmt(n)} voters">${pf(n/d*100)}</span>`:'—';
   const make=(id,group,labelFn)=>{
     const tbody=document.querySelector('#recap-'+id+'-table tbody');
     if(!tbody)return;
@@ -1302,9 +1354,11 @@ function renderRecapTab(latest){
     tbody.innerHTML=rows.map(k=>{
       const d=regG[k]||0, m=hG[k]||{};
       const mail=m.mail||0, early=m.early||0, eday=m.election_day||0, other=m.provisional_other||0;
-      const dnv=Math.max(d-mail-early-eday-other,0);
-      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td>${cell(dnv,d)}</td></tr>`;
-    }).join('')||'<tr><td colspan="7">No data yet.</td></tr>';
+      const voted=mail+early+eday+other, dnv=Math.max(d-voted,0);
+      const w=n=>d?Math.min(n/d*100,100).toFixed(2):0;
+      const bar=`<div class="mix-bar" title="${d?pf(voted/d*100):'—'} voted"><span style="width:${w(mail)}%;background:var(--indigo-fill)"></span><span style="width:${w(early)}%;background:var(--teal-fill)"></span><span style="width:${w(eday)}%;background:var(--gold)"></span><span style="width:${w(other)}%;background:var(--brick-fill)"></span></div><span style="display:none">${d?(voted/d*100).toFixed(2):0}</span>`;
+      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td>${bar}</td><td class="dnv">${cell(dnv,d)}</td></tr>`;
+    }).join('')||'<tr><td colspan="8">No data yet.</td></tr>';
     makeSortable('recap-'+id+'-table');
   };
   make('race','race');
