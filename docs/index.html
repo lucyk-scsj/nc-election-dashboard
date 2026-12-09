@@ -231,6 +231,7 @@ footer a{text-decoration:underline;}
 <!-- ── WHO VOTED HOW (recap) ─────────────────────────────────── -->
 <div id="tab-recap" class="tab-panel hide-dnv">
   <main>
+    <div class="kpi-strip" id="recap-kpis" style="margin-top:20px"></div>
     <div class="panel" style="margin:16px 0 24px">
       <p style="font-size:12px;color:var(--ink-2);margin:0;line-height:1.6" id="recap-note">No data yet. This tab fills in after the next data update.</p>
       <div class="mix-legend" id="recap-legend">
@@ -245,7 +246,7 @@ footer a{text-decoration:underline;}
       <section class="section">
         <div class="section-head"><h2>By race and ethnicity</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-raceeth-table">
-          <thead><tr><th>Race / ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
+          <thead><tr><th>Race / ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Total turnout</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
         <p style="font-size:11px;color:var(--ink-2);margin-top:8px;line-height:1.5">Anyone marked Hispanic or Latino is counted in that row, whatever their race. Everyone else is grouped by race as non-Hispanic, which includes voters whose ethnicity is undesignated.</p>
@@ -253,16 +254,17 @@ footer a{text-decoration:underline;}
       <section class="section">
         <div class="section-head"><h2>By age group</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-age-table">
-          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
+          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Total turnout</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
-        <div class="section-head"><h2>By party</h2></div>
-        <div class="table-wrap"><table class="data-table" id="recap-party-table">
-          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
+        <div class="section-head"><h2>Young voters, ages 18–25</h2><span class="section-note">by race and ethnicity</span></div>
+        <div class="table-wrap"><table class="data-table" id="recap-young-table">
+          <thead><tr><th>Race / ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Total turnout</th><th>Turnout mix</th><th class="dnv">Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
+        <p style="font-size:11px;color:var(--ink-2);margin-top:8px;line-height:1.5">Percentages are the share of registered 18–25-year-olds in each group. Some groups are small, so their percentages can move a lot with a few voters. Check the registered voters column before comparing.</p>
       </section>
   </main>
 </div>
@@ -1331,9 +1333,12 @@ function renderRecapTab(latest){
     note.innerHTML='<strong>No data yet.</strong> This tab needs the voter registration and vote history files from NCSBE. It will fill in after the next data update.';
     return;
   }
-  const bm=hist.by_method||{};
+  document.getElementById('recap-kpis').innerHTML=kpiHTML([
+    {label:'Registered voters',value:fmt(reg.total)},
+    {label:'Voted',value:fmt(hist.total_voted)},
+    {label:'Total turnout',value:pf(reg.total?hist.total_voted/reg.total*100:0),cls:'teal',sub:'of registered voters'},
+  ]);
   note.innerHTML=`Each row shows the share of <em>registered</em> voters in that group who voted a given way. `
-    +`${fmt(hist.total_voted)} of ${fmt(reg.total)} registered voters (${pf(reg.total?hist.total_voted/reg.total*100:0)}) voted. `
     +`<strong>Early</strong> includes early curbside. <strong>Election Day</strong> includes curbside. `
     +`<strong>Provisional / other</strong> covers provisional and transfer ballots. `
     +`Hover a percentage to see the number of voters. `
@@ -1342,10 +1347,10 @@ function renderRecapTab(latest){
   const lc=new Set(['or','of']);
   const pretty=k=>String(k).toLowerCase().split(' ').map((w,i)=>(i&&lc.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
   const cell=(n,d)=>d?`<span title="${fmt(n)} voters">${pf(n/d*100)}</span>`:'—';
-  const make=(id,group,labelFn,tierFn)=>{
+  const make=(id,regG,hG,labelFn,tierFn)=>{
     const tbody=document.querySelector('#recap-'+id+'-table tbody');
     if(!tbody)return;
-    const regG=reg[group]||{}, hG=hist[group]||{};
+    regG=regG||{}; hG=hG||{};
     const rows=Object.keys(regG).sort((a,b)=>((tierFn?tierFn(a)-tierFn(b):0)||regG[b]-regG[a]));
     tbody.innerHTML=rows.map(k=>{
       const d=regG[k]||0, m=hG[k]||{};
@@ -1354,13 +1359,15 @@ function renderRecapTab(latest){
       const w=n=>d?Math.min(n/d*100,100).toFixed(2):0;
       const seg=(n,color,name)=>`<span data-tip="${name}: ${d?pf(n/d*100):'—'} (${fmt(n)} voters)" style="width:${w(n)}%;${n?'min-width:2px;':''}background:${color}"></span>`;
       const bar=`<div class="mix-bar">${seg(mail,'var(--indigo-fill)','Absentee by mail')}${seg(early,'var(--teal-fill)','In-person early')}${seg(eday,'var(--gold)','Election Day')}${seg(other,'var(--brick-fill)','Provisional / other')}</div><span style="display:none">${d?(voted/d*100).toFixed(2):0}</span>`;
-      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td>${bar}</td><td class="dnv">${cell(dnv,d)}</td></tr>`;
-    }).join('')||'<tr><td colspan="8">No data yet.</td></tr>';
+      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td><strong>${cell(voted,d)}</strong></td><td>${bar}</td><td class="dnv">${cell(dnv,d)}</td></tr>`;
+    }).join('')||'<tr><td colspan="9">No data yet.</td></tr>';
     makeSortable('recap-'+id+'-table');
   };
-  make('raceeth','race_ethnicity',k=>k,k=>k==='Hispanic or Latino'?1:0);
-  make('age','age');
-  make('party','party',k=>({DEM:'Democratic',REP:'Republican',UNA:'Unaffiliated',LIB:'Libertarian',GRE:'Green'})[k]||k);
+  const tier=k=>k==='Hispanic or Latino'?1:0;
+  make('raceeth',reg.race_ethnicity,hist.race_ethnicity,k=>k,tier);
+  const ageOrder=['Age 18 - 25','Age 26 - 40','Age 41 - 65','Age Over 66'];
+  make('age',reg.age,hist.age,null,k=>ageOrder.indexOf(k));
+  make('young',(reg.age_race_eth||{})['Age 18 - 25'],(hist.age_race_eth||{})['Age 18 - 25'],k=>k,tier);
 }
 
 // ── init ──────────────────────────────────────────────────────────────────────

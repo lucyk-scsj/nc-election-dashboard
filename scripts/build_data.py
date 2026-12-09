@@ -725,6 +725,11 @@ def summarize_registration(df):
     }
     for key, col in STAT_GROUPS.items():
         out[key] = {str(k): int(v) for k, v in df.groupby(col)["n"].sum().items()}
+    # age group x race/ethnicity (for the young-voters section)
+    ar = {}
+    for (age, re_), v in df.groupby(["age_group", "race_eth"])["n"].sum().items():
+        ar.setdefault(str(age), {})[str(re_)] = int(v)
+    out["age_race_eth"] = ar
     return out
 
 
@@ -762,6 +767,10 @@ def summarize_history(df):
         for (label, vg), v in piv.items():
             grouped.setdefault(str(label), {})[str(vg)] = int(v)
         out[key] = grouped
+    ar = {}
+    for (age, re_, vg), v in df.groupby(["age_group", "race_eth", "vote_group"])["n"].sum().items():
+        ar.setdefault(str(age), {}).setdefault(str(re_), {})[str(vg)] = int(v)
+    out["age_race_eth"] = ar
     return out
 
 
