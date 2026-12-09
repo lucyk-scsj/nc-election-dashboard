@@ -78,27 +78,6 @@ def pct(n, d):
     return round(100 * n / d, 2) if d else None
 
 
-AGE_BINS   = [17, 25, 40, 65, 200]
-AGE_LABELS = ["Age 18 - 25", "Age 26 - 40", "Age 41 - 65", "Age Over 65"]
-
-
-def _recap_update(df, store):
-    """Count ACCEPTED ballots by race / ethnicity / age group / party."""
-    acc = df[df["ballot_rtn_status"].isin(ACCEPTED)]
-    if acc.empty:
-        return
-    if "race" in acc:
-        store["race"].update(acc["race"].value_counts().to_dict())
-    if "ethnicity" in acc:
-        store["ethnicity"].update(acc["ethnicity"].value_counts().to_dict())
-    if "voter_party_code" in acc:
-        store["party"].update(acc["voter_party_code"].value_counts().to_dict())
-    if "age" in acc:
-        age = pd.to_numeric(acc["age"], errors="coerce")
-        bucket = pd.cut(age, AGE_BINS, labels=AGE_LABELS)
-        store["age"].update(bucket.value_counts().to_dict())
-
-
 # ── absentee (chunked to handle general-election file sizes) ─────────────────
 def fetch_absentee_df(cfg):
     us, compact = election_date_parts(cfg)
@@ -139,10 +118,6 @@ def fetch_absentee_df(cfg):
         ev_county = {}
         ev_race   = Counter(); ev_gender = Counter(); ev_party = Counter()
         ev_age    = Counter(); ev_ethnicity = Counter()
-
-        # accepted ballots by group, for the "Who Voted How" recap tab
-        recap = {k: {g: Counter() for g in ("race", "ethnicity", "age", "party")}
-                 for k in ("mail", "early_voting")}
 
         reader = pd.read_csv(cp, dtype=str, low_memory=False,
                              usecols=cols, encoding="utf-8",
@@ -253,14 +228,10 @@ def fetch_absentee_df(cfg):
             ev_cured    += ecu2;ev_rejected += er;  ev_sdr_total+=est
             ev_sdr_failed+=esf; ev_sdr_cured+=esc
 
-            _recap_update(mail, recap["mail"])
-            _recap_update(ev,   recap["early_voting"])
-
     mail_returned = sum(v["returned"] for k, v in m_county.items() if k and k.upper() != "NAN")
     ev_returned   = sum(v["returned"] for k, v in ev_county.items() if k and k.upper() != "NAN")
 
     return {
-        "recap": {k: {g: dict(c) for g, c in v.items()} for k, v in recap.items()},
         "mail": {
             "total_returned": mail_returned,
             "accepted": m_accepted, "curable": m_curable,
@@ -319,50 +290,95 @@ REG_ETHNIC = {"NL": "NOT HISPANIC or NOT LATINO", "HL": "HISPANIC or LATINO",
 REG_AGE = {"Age Over 66": "Age Over 65"}
 
 
-def fetch_registration(cfg):
-    """Registered voters on election day, by race / ethnicity / age / party / county."""
+def _download_stats_df(cfg, name):
+    """Download an ENRS stats zip (tab-separated text) into a DataFrame."""
     us, compact = election_date_parts(cfg)
     url = (f"https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/{us}"
-           f"/voter_stats_{compact}.zip")
+           f"/{name}_{compact}.zip")
     with tempfile.TemporaryDirectory() as tmp:
-        zp = Path(tmp) / "voter_stats.zip"
+        zp = Path(tmp) / f"{name}.zip"
         download_to_file(url, zp)
         with zipfile.ZipFile(zp) as zf:
             member = next(n for n in zf.namelist()
                           if n.lower().endswith((".txt", ".csv"))
                           and "__macosx" not in n.lower())
-            fp = Path(tmp) / "voter_stats.txt"
+            fp = Path(tmp) / f"{name}.txt"
             with zf.open(member) as src, open(fp, "wb") as dst:
                 shutil.copyfileobj(src, dst, length=1024 * 1024)
-        df = pd.read_csv(fp, sep="\t", dtype=str, low_memory=False,
-                         encoding="utf-8", encoding_errors="replace")
-    return summarize_registration(df)
+        return pd.read_csv(fp, sep="\t", dtype=str, low_memory=False,
+                           encoding="utf-8", encoding_errors="replace")
 
 
-def summarize_registration(df):
+def _normalize_stats(df):
+    """Shared clean-up for voter_stats and history_stats."""
     df.columns = [c.strip().lower() for c in df.columns]
     df["n"] = pd.to_numeric(df["total_voters"], errors="coerce").fillna(0).astype(int)
-    for c in ("county_desc", "party_cd", "race_code", "ethnic_code", "age"):
-        df[c] = df[c].astype(str).str.strip().str.upper() if c != "age" \
-                else df[c].astype(str).str.strip()
+    df["county_desc"] = df["county_desc"].astype(str).str.strip().str.upper()
+    df["party"] = df["party_cd"].astype(str).str.strip().str.upper()
     # upper-cased so they match the ballot file, which the pipeline upper-cases
     df["race"]      = df["race_code"].map(REG_RACE).fillna("UNDESIGNATED").str.upper()
     df["ethnicity"] = df["ethnic_code"].map(REG_ETHNIC).fillna("UNDESIGNATED").str.upper()
-    df["age_group"] = df["age"].replace(REG_AGE)
+    df["age_group"] = df["age"].astype(str).str.strip().replace(REG_AGE)
+    return df
 
-    def tally(col):
-        return {str(k): int(v) for k, v in df.groupby(col)["n"].sum().items()}
 
-    return {
+STAT_GROUPS = {"race": "race", "ethnicity": "ethnicity",
+               "age": "age_group", "party": "party"}
+
+
+def fetch_registration(cfg):
+    """Registered voters on election day, by race / ethnicity / age / party / county."""
+    return summarize_registration(_download_stats_df(cfg, "voter_stats"))
+
+
+def summarize_registration(df):
+    df = _normalize_stats(df)
+    out = {
         "as_of": str(df["update_date"].iloc[0]) if len(df) else None,
         "total": int(df["n"].sum()),
-        "race": tally("race"),
-        "ethnicity": tally("ethnicity"),
-        "age": tally("age_group"),
-        "party": tally("party_cd"),
         "by_county": [{"county_desc": k, "total": int(v)}
                       for k, v in df.groupby("county_desc")["n"].sum().items()],
     }
+    for key, col in STAT_GROUPS.items():
+        out[key] = {str(k): int(v) for k, v in df.groupby(col)["n"].sum().items()}
+    return out
+
+
+# ── vote history (history_stats): who voted, and how ─────────────────────────
+# voting_method codes in NCSBE's history file, grouped for the recap tab.
+# Early curbside (EC) counts as early voting and curbside (C) as Election Day.
+# Provisional (P) and Transfer (T) are kept together as "provisional / other".
+HISTORY_GROUPS = {
+    "M": "mail",
+    "EV": "early", "EC": "early",
+    "V": "election_day", "C": "election_day",
+    "P": "provisional_other", "T": "provisional_other",
+}
+
+
+def fetch_history(cfg):
+    return summarize_history(_download_stats_df(cfg, "history_stats"))
+
+
+def summarize_history(df):
+    df = _normalize_stats(df)
+    df["vote_group"] = (df["voting_method"].astype(str).str.strip().str.upper()
+                        .map(HISTORY_GROUPS).fillna("provisional_other"))
+    out = {
+        "as_of": str(df["update_date"].iloc[0]) if len(df) else None,
+        "total_voted": int(df["n"].sum()),
+        "methods": {str(k): int(v) for k, v in
+                    df.groupby("voting_method_desc")["n"].sum().items()},
+        "by_method": {str(k): int(v) for k, v in
+                      df.groupby("vote_group")["n"].sum().items()},
+    }
+    for key, col in STAT_GROUPS.items():
+        piv = df.groupby([col, "vote_group"])["n"].sum()
+        grouped = {}
+        for (label, vg), v in piv.items():
+            grouped.setdefault(str(label), {})[str(vg)] = int(v)
+        out[key] = grouped
+    return out
 
 
 # ── demo stats (requested ballots) ───────────────────────────────────────────
@@ -574,7 +590,6 @@ def main():
         ab = fetch_absentee_df(cfg)
         result["absentee_mail"]          = ab["mail"]
         result["absentee_early_voting"]  = ab["early_voting"]
-        result["recap_voted"]            = ab.get("recap")
     except (HTTPError, URLError, StopIteration) as e:
         print(f"[build] absentee not available: {e}", file=sys.stderr)
         result["absentee_mail"] = result["absentee_early_voting"] = None
@@ -586,6 +601,13 @@ def main():
     except (HTTPError, URLError, StopIteration) as e:
         print(f"[build] voter_stats not available: {e}", file=sys.stderr)
         result["registration"] = None
+
+    # vote history (who voted and how, incl. Election Day)
+    try:
+        result["vote_history"] = fetch_history(cfg)
+    except (HTTPError, URLError, StopIteration) as e:
+        print(f"[build] history_stats not available: {e}", file=sys.stderr)
+        result["vote_history"] = None
 
     # demo stats (requested ballots)
     try:

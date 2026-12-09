@@ -199,28 +199,28 @@ footer a{text-decoration:underline;}
       <section class="section">
         <div class="section-head"><h2>By race</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-race-table">
-          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By ethnicity</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-ethnicity-table">
-          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By age group</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-age-table">
-          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
       <section class="section">
         <div class="section-head"><h2>By party</h2></div>
         <div class="table-wrap"><table class="data-table" id="recap-party-table">
-          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Provisional / other</th><th>Did not vote</th></tr></thead>
           <tbody></tbody>
         </table></div>
       </section>
@@ -1278,33 +1278,38 @@ document.getElementById('prov-county-filter').addEventListener('change',function
 
 // ── WHO VOTED HOW ─────────────────────────────────────────────────────────────
 function renderRecapTab(latest){
-  const reg=latest.registration, voted=latest.recap_voted;
+  const reg=latest.registration, hist=latest.vote_history;
   const note=document.getElementById('recap-note');
-  if(!reg||!voted){
-    note.innerHTML='<strong>No data yet.</strong> This tab needs the voter registration file and the absentee ballot file. It will fill in after the next data update.';
+  if(!reg||!hist){
+    note.innerHTML='<strong>No data yet.</strong> This tab needs the voter registration and vote history files from NCSBE. It will fill in after the next data update.';
     return;
   }
-  note.innerHTML='Each row shows the share of <em>registered</em> voters in that group who voted a given way. '
-    +'Absentee by mail and in-person early voting count accepted ballots only. '
-    +'Election Day and Did not vote show "—" because the Election Day vote history file is not loaded yet. '
-    +'Registered voters are as of '+(reg.as_of||'Election Day')+'.';
+  const bm=hist.by_method||{};
+  note.innerHTML=`Each row shows the share of <em>registered</em> voters in that group who voted a given way. `
+    +`${fmt(hist.total_voted)} of ${fmt(reg.total)} registered voters (${pf(reg.total?hist.total_voted/reg.total*100:0)}) voted. `
+    +`<strong>Early</strong> includes early curbside. <strong>Election Day</strong> includes curbside. `
+    +`<strong>Provisional / other</strong> covers provisional and transfer ballots. `
+    +`<strong>Did not vote</strong> is registered voters with no vote on record. It includes everyone on the rolls, including inactive registrants. `
+    +`Registered voters are as of ${reg.as_of||'Election Day'}; vote history is as of ${hist.as_of||'—'}.`;
   const lc=new Set(['or','of']);
   const pretty=k=>String(k).toLowerCase().split(' ').map((w,i)=>(i&&lc.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
-  const pctCell=(n,d)=>d?`${pf(n/d*100)} <span style="color:var(--ink-2);font-size:10px">(${fmt(n)})</span>`:'—';
+  const cell=(n,d)=>d?`${pf(n/d*100)} <span style="color:var(--ink-2);font-size:10px">(${fmt(n)})</span>`:'—';
   const make=(id,group,labelFn)=>{
     const tbody=document.querySelector('#recap-'+id+'-table tbody');
     if(!tbody)return;
-    const regG=reg[group]||{}, mail=(voted.mail||{})[group]||{}, ev=(voted.early_voting||{})[group]||{};
+    const regG=reg[group]||{}, hG=hist[group]||{};
     const rows=Object.keys(regG).sort((a,b)=>regG[b]-regG[a]);
     tbody.innerHTML=rows.map(k=>{
-      const d=regG[k]||0;
-      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${pctCell(mail[k]||0,d)}</td><td>${pctCell(ev[k]||0,d)}</td><td>—</td><td>—</td></tr>`;
-    }).join('')||'<tr><td colspan="6">No data yet.</td></tr>';
+      const d=regG[k]||0, m=hG[k]||{};
+      const mail=m.mail||0, early=m.early||0, eday=m.election_day||0, other=m.provisional_other||0;
+      const dnv=Math.max(d-mail-early-eday-other,0);
+      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${cell(mail,d)}</td><td>${cell(early,d)}</td><td>${cell(eday,d)}</td><td>${cell(other,d)}</td><td>${cell(dnv,d)}</td></tr>`;
+    }).join('')||'<tr><td colspan="7">No data yet.</td></tr>';
     makeSortable('recap-'+id+'-table');
   };
   make('race','race');
   make('ethnicity','ethnicity');
-  make('age','age',k=>k.replace('Age Over 65','Age Over 65'));
+  make('age','age');
   make('party','party',k=>({DEM:'Democratic',REP:'Republican',UNA:'Unaffiliated',LIB:'Libertarian',GRE:'Green'})[k]||k);
 }
 
