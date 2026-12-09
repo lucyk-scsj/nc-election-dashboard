@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:56:36.996992+00:00",
+  "generated_at": "2026-12-09T15:06:52.738544+00:00",
   "election_date": "2026-11-03",
   "election_label": "2026 General Election",
   "status": "ok",
@@ -37756,6 +37756,17 @@
       "NOT HISPANIC OR NOT LATINO": 4961734,
       "UNDESIGNATED": 2568269
     },
+    "race_ethnicity": {
+      "American Indian or Alaska Native, non-Hispanic": 54944,
+      "Asian, non-Hispanic": 147284,
+      "Black or African American, non-Hispanic": 1510912,
+      "Hispanic or Latino": 372358,
+      "Native Hawaiian or Pacific Islander, non-Hispanic": 1037,
+      "Other, non-Hispanic": 140649,
+      "Two or more races, non-Hispanic": 27826,
+      "Undesignated race, non-Hispanic": 716883,
+      "White, non-Hispanic": 4930468
+    },
     "age": {
       "Age 18 - 25": 1030536,
       "Age 26 - 40": 1983542,
@@ -37856,6 +37867,62 @@
         "election_day": 384106,
         "mail": 37133,
         "provisional_other": 14798
+      }
+    },
+    "race_ethnicity": {
+      "American Indian or Alaska Native, non-Hispanic": {
+        "early": 12315,
+        "election_day": 9590,
+        "mail": 287,
+        "provisional_other": 244
+      },
+      "Asian, non-Hispanic": {
+        "early": 44916,
+        "election_day": 22589,
+        "mail": 3326,
+        "provisional_other": 606
+      },
+      "Black or African American, non-Hispanic": {
+        "early": 584882,
+        "election_day": 210829,
+        "mail": 12584,
+        "provisional_other": 9437
+      },
+      "Hispanic or Latino": {
+        "early": 94518,
+        "election_day": 56139,
+        "mail": 2917,
+        "provisional_other": 2566
+      },
+      "Native Hawaiian or Pacific Islander, non-Hispanic": {
+        "early": 233,
+        "election_day": 90,
+        "mail": 5,
+        "provisional_other": 10
+      },
+      "Other, non-Hispanic": {
+        "early": 39770,
+        "election_day": 21137,
+        "mail": 2006,
+        "provisional_other": 582
+      },
+      "Two or more races, non-Hispanic": {
+        "early": 8253,
+        "election_day": 3799,
+        "mail": 439,
+        "provisional_other": 216
+      },
+      "Undesignated race, non-Hispanic": {
+        "early": 158119,
+        "election_day": 83477,
+        "mail": 11307,
+        "provisional_other": 6317
+      },
+      "White, non-Hispanic": {
+        "early": 1785075,
+        "election_day": 959500,
+        "mail": 75767,
+        "provisional_other": 15084
       }
     },
     "age": {
