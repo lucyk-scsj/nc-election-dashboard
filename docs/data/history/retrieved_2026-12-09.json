@@ -1,0 +1,3884 @@
+{
+  "generated_at": "2026-12-09T14:43:57.067557+00:00",
+  "election_date": "2026-11-03",
+  "election_label": "2026 General Election",
+  "status": "ok",
+  "absentee_mail": {
+    "total_returned": 169290,
+    "accepted": 108696,
+    "curable": 1710,
+    "cured": 1790,
+    "rejected_or_spoiled": 24645,
+    "pct_curable_of_returned": 1.01,
+    "sdr": {
+      "total_sdr_ballots": 1,
+      "failed_verification": 0,
+      "cured": 0,
+      "pct_failed_of_sdr": 0.0
+    },
+    "by_county": [
+      {
+        "county_desc": "ALAMANCE",
+        "returned": 2428,
+        "accepted": 1647,
+        "curable": 34,
+        "cured": 34,
+        "rejected": 286,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ALEXANDER",
+        "returned": 222,
+        "accepted": 132,
+        "curable": 3,
+        "cured": 3,
+        "rejected": 29,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ALLEGHANY",
+        "returned": 134,
+        "accepted": 89,
+        "curable": 0,
+        "cured": 1,
+        "rejected": 16,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ANSON",
+        "returned": 116,
+        "accepted": 59,
+        "curable": 3,
+        "cured": 1,
+        "rejected": 19,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ASHE",
+        "returned": 336,
+        "accepted": 205,
+        "curable": 2,
+        "cured": 4,
+        "rejected": 56,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "AVERY",
+        "returned": 173,
+        "accepted": 96,
+        "curable": 2,
+        "cured": 1,
+        "rejected": 39,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BEAUFORT",
+        "returned": 420,
+        "accepted": 272,
+        "curable": 4,
+        "cured": 4,
+        "rejected": 68,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BERTIE",
+        "returned": 93,
+        "accepted": 52,
+        "curable": 1,
+        "cured": 1,
+        "rejected": 7,
+        "sdr_total": 1,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BLADEN",
+        "returned": 242,
+        "accepted": 163,
+        "curable": 8,
+        "cured": 1,
+        "rejected": 32,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BRUNSWICK",
+        "returned": 4584,
+        "accepted": 2766,
+        "curable": 108,
+        "cured": 119,
+        "rejected": 871,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BUNCOMBE",
+        "returned": 7024,
+        "accepted": 4546,
+        "curable": 61,
+        "cured": 70,
+        "rejected": 1210,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BURKE",
+        "returned": 858,
+        "accepted": 550,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 124,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CABARRUS",
+        "returned": 3742,
+        "accepted": 2538,
+        "curable": 23,
+        "cured": 27,
+        "rejected": 480,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CALDWELL",
+        "returned": 723,
+        "accepted": 463,
+        "curable": 17,
+        "cured": 11,
+        "rejected": 91,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CAMDEN",
+        "returned": 98,
+        "accepted": 63,
+        "curable": 1,
+        "cured": 0,
+        "rejected": 5,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CARTERET",
+        "returned": 1035,
+        "accepted": 693,
+        "curable": 26,
+        "cured": 10,
+        "rejected": 103,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CASWELL",
+        "returned": 187,
+        "accepted": 122,
+        "curable": 1,
+        "cured": 1,
+        "rejected": 23,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CATAWBA",
+        "returned": 1939,
+        "accepted": 1264,
+        "curable": 4,
+        "cured": 19,
+        "rejected": 279,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHATHAM",
+        "returned": 2382,
+        "accepted": 1589,
+        "curable": 2,
+        "cured": 3,
+        "rejected": 403,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHEROKEE",
+        "returned": 376,
+        "accepted": 262,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 29,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHOWAN",
+        "returned": 139,
+        "accepted": 94,
+        "curable": 1,
+        "cured": 0,
+        "rejected": 15,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CLAY",
+        "returned": 146,
+        "accepted": 97,
+        "curable": 0,
+        "cured": 7,
+        "rejected": 28,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CLEVELAND",
+        "returned": 832,
+        "accepted": 588,
+        "curable": 0,
+        "cured": 4,
+        "rejected": 68,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "COLUMBUS",
+        "returned": 336,
+        "accepted": 230,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 35,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CRAVEN",
+        "returned": 1574,
+        "accepted": 1072,
+        "curable": 8,
+        "cured": 11,
+        "rejected": 189,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CUMBERLAND",
+        "returned": 3771,
+        "accepted": 2269,
+        "curable": 21,
+        "cured": 74,
+        "rejected": 441,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CURRITUCK",
+        "returned": 378,
+        "accepted": 256,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 34,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DARE",
+        "returned": 776,
+        "accepted": 497,
+        "curable": 5,
+        "cured": 13,
+        "rejected": 109,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DAVIDSON",
+        "returned": 2118,
+        "accepted": 1486,
+        "curable": 23,
+        "cured": 8,
+        "rejected": 211,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DAVIE",
+        "returned": 538,
+        "accepted": 348,
+        "curable": 15,
+        "cured": 5,
+        "rejected": 71,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DUPLIN",
+        "returned": 388,
+        "accepted": 217,
+        "curable": 4,
+        "cured": 6,
+        "rejected": 42,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DURHAM",
+        "returned": 6927,
+        "accepted": 4491,
+        "curable": 127,
+        "cured": 67,
+        "rejected": 1068,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "EDGECOMBE",
+        "returned": 271,
+        "accepted": 154,
+        "curable": 8,
+        "cured": 2,
+        "rejected": 43,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "FORSYTH",
+        "returned": 7559,
+        "accepted": 4638,
+        "curable": 161,
+        "cured": 0,
+        "rejected": 1153,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "FRANKLIN",
+        "returned": 1089,
+        "accepted": 702,
+        "curable": 6,
+        "cured": 34,
+        "rejected": 167,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GASTON",
+        "returned": 2804,
+        "accepted": 1778,
+        "curable": 21,
+        "cured": 8,
+        "rejected": 338,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GATES",
+        "returned": 98,
+        "accepted": 71,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 7,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GRAHAM",
+        "returned": 94,
+        "accepted": 79,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 4,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GRANVILLE",
+        "returned": 677,
+        "accepted": 441,
+        "curable": 9,
+        "cured": 7,
+        "rejected": 109,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GREENE",
+        "returned": 197,
+        "accepted": 121,
+        "curable": 1,
+        "cured": 1,
+        "rejected": 26,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GUILFORD",
+        "returned": 7377,
+        "accepted": 4646,
+        "curable": 111,
+        "cured": 108,
+        "rejected": 1091,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HALIFAX",
+        "returned": 313,
+        "accepted": 208,
+        "curable": 1,
+        "cured": 1,
+        "rejected": 37,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HARNETT",
+        "returned": 1846,
+        "accepted": 1219,
+        "curable": 18,
+        "cured": 12,
+        "rejected": 231,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HAYWOOD",
+        "returned": 959,
+        "accepted": 675,
+        "curable": 11,
+        "cured": 5,
+        "rejected": 97,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HENDERSON",
+        "returned": 2963,
+        "accepted": 1969,
+        "curable": 5,
+        "cured": 20,
+        "rejected": 448,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HERTFORD",
+        "returned": 141,
+        "accepted": 91,
+        "curable": 4,
+        "cured": 4,
+        "rejected": 7,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HOKE",
+        "returned": 427,
+        "accepted": 253,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 42,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HYDE",
+        "returned": 57,
+        "accepted": 41,
+        "curable": 0,
+        "cured": 1,
+        "rejected": 4,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "IREDELL",
+        "returned": 2959,
+        "accepted": 1965,
+        "curable": 1,
+        "cured": 18,
+        "rejected": 371,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JACKSON",
+        "returned": 558,
+        "accepted": 346,
+        "curable": 0,
+        "cured": 1,
+        "rejected": 103,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JOHNSTON",
+        "returned": 3026,
+        "accepted": 1891,
+        "curable": 53,
+        "cured": 18,
+        "rejected": 487,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JONES",
+        "returned": 77,
+        "accepted": 41,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 14,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LEE",
+        "returned": 722,
+        "accepted": 470,
+        "curable": 3,
+        "cured": 5,
+        "rejected": 103,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LENOIR",
+        "returned": 460,
+        "accepted": 312,
+        "curable": 0,
+        "cured": 12,
+        "rejected": 58,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LINCOLN",
+        "returned": 1081,
+        "accepted": 671,
+        "curable": 11,
+        "cured": 13,
+        "rejected": 207,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MACON",
+        "returned": 670,
+        "accepted": 453,
+        "curable": 1,
+        "cured": 0,
+        "rejected": 84,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MADISON",
+        "returned": 309,
+        "accepted": 183,
+        "curable": 2,
+        "cured": 0,
+        "rejected": 50,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MARTIN",
+        "returned": 152,
+        "accepted": 108,
+        "curable": 4,
+        "cured": 0,
+        "rejected": 15,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MCDOWELL",
+        "returned": 429,
+        "accepted": 254,
+        "curable": 2,
+        "cured": 3,
+        "rejected": 70,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MECKLENBURG",
+        "returned": 21987,
+        "accepted": 13427,
+        "curable": 59,
+        "cured": 252,
+        "rejected": 3965,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MITCHELL",
+        "returned": 175,
+        "accepted": 94,
+        "curable": 4,
+        "cured": 0,
+        "rejected": 28,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MONTGOMERY",
+        "returned": 203,
+        "accepted": 135,
+        "curable": 4,
+        "cured": 1,
+        "rejected": 26,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MOORE",
+        "returned": 2326,
+        "accepted": 1623,
+        "curable": 43,
+        "cured": 29,
+        "rejected": 267,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NASH",
+        "returned": 848,
+        "accepted": 544,
+        "curable": 3,
+        "cured": 12,
+        "rejected": 134,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NEW HANOVER",
+        "returned": 4996,
+        "accepted": 3164,
+        "curable": 109,
+        "cured": 86,
+        "rejected": 672,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NORTHAMPTON",
+        "returned": 126,
+        "accepted": 71,
+        "curable": 6,
+        "cured": 4,
+        "rejected": 20,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ONSLOW",
+        "returned": 2207,
+        "accepted": 1341,
+        "curable": 12,
+        "cured": 40,
+        "rejected": 252,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ORANGE",
+        "returned": 4376,
+        "accepted": 3112,
+        "curable": 44,
+        "cured": 40,
+        "rejected": 499,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PAMLICO",
+        "returned": 186,
+        "accepted": 132,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 22,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PASQUOTANK",
+        "returned": 486,
+        "accepted": 262,
+        "curable": 5,
+        "cured": 1,
+        "rejected": 73,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PENDER",
+        "returned": 918,
+        "accepted": 592,
+        "curable": 8,
+        "cured": 17,
+        "rejected": 103,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PERQUIMANS",
+        "returned": 144,
+        "accepted": 97,
+        "curable": 3,
+        "cured": 1,
+        "rejected": 21,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PERSON",
+        "returned": 374,
+        "accepted": 264,
+        "curable": 0,
+        "cured": 10,
+        "rejected": 47,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PITT",
+        "returned": 1460,
+        "accepted": 874,
+        "curable": 30,
+        "cured": 19,
+        "rejected": 193,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "POLK",
+        "returned": 356,
+        "accepted": 255,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 41,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RANDOLPH",
+        "returned": 1324,
+        "accepted": 865,
+        "curable": 25,
+        "cured": 15,
+        "rejected": 148,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RICHMOND",
+        "returned": 207,
+        "accepted": 107,
+        "curable": 7,
+        "cured": 0,
+        "rejected": 21,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROBESON",
+        "returned": 462,
+        "accepted": 244,
+        "curable": 9,
+        "cured": 1,
+        "rejected": 72,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROCKINGHAM",
+        "returned": 697,
+        "accepted": 409,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 104,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROWAN",
+        "returned": 1506,
+        "accepted": 965,
+        "curable": 24,
+        "cured": 15,
+        "rejected": 176,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RUTHERFORD",
+        "returned": 634,
+        "accepted": 381,
+        "curable": 5,
+        "cured": 1,
+        "rejected": 76,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SAMPSON",
+        "returned": 359,
+        "accepted": 202,
+        "curable": 3,
+        "cured": 7,
+        "rejected": 44,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SCOTLAND",
+        "returned": 243,
+        "accepted": 157,
+        "curable": 3,
+        "cured": 0,
+        "rejected": 18,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "STANLY",
+        "returned": 618,
+        "accepted": 398,
+        "curable": 22,
+        "cured": 15,
+        "rejected": 71,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "STOKES",
+        "returned": 453,
+        "accepted": 280,
+        "curable": 5,
+        "cured": 0,
+        "rejected": 57,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SURRY",
+        "returned": 844,
+        "accepted": 552,
+        "curable": 12,
+        "cured": 2,
+        "rejected": 100,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SWAIN",
+        "returned": 132,
+        "accepted": 80,
+        "curable": 0,
+        "cured": 4,
+        "rejected": 22,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "TRANSYLVANIA",
+        "returned": 633,
+        "accepted": 451,
+        "curable": 3,
+        "cured": 7,
+        "rejected": 97,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "TYRRELL",
+        "returned": 13,
+        "accepted": 6,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 3,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "UNION",
+        "returned": 3550,
+        "accepted": 2214,
+        "curable": 0,
+        "cured": 3,
+        "rejected": 543,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "VANCE",
+        "returned": 357,
+        "accepted": 209,
+        "curable": 12,
+        "cured": 2,
+        "rejected": 48,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WAKE",
+        "returned": 29551,
+        "accepted": 19390,
+        "curable": 281,
+        "cured": 403,
+        "rejected": 4384,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WARREN",
+        "returned": 186,
+        "accepted": 133,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 17,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WASHINGTON",
+        "returned": 62,
+        "accepted": 43,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 4,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WATAUGA",
+        "returned": 895,
+        "accepted": 624,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 106,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WAYNE",
+        "returned": 994,
+        "accepted": 618,
+        "curable": 23,
+        "cured": 8,
+        "rejected": 99,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WILKES",
+        "returned": 657,
+        "accepted": 469,
+        "curable": 3,
+        "cured": 2,
+        "rejected": 63,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WILSON",
+        "returned": 721,
+        "accepted": 472,
+        "curable": 1,
+        "cured": 9,
+        "rejected": 78,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "YADKIN",
+        "returned": 354,
+        "accepted": 230,
+        "curable": 5,
+        "cured": 6,
+        "rejected": 43,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "YANCEY",
+        "returned": 320,
+        "accepted": 214,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 41,
+        "sdr_total": 0,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      }
+    ],
+    "demographics": {
+      "race_accepted": {
+        "WHITE": 76647,
+        "UNDESIGNATED": 11665,
+        "BLACK OR AFRICAN AMERICAN": 12639,
+        "OTHER": 3544,
+        "ASIAN": 3343,
+        "TWO OR MORE RACES": 558,
+        "INDIAN AMERICAN OR ALASKA NATIVE": 295,
+        "NATIVE HAWAIIAN OR PACIFIC ISLANDER": 5
+      },
+      "race_not_accepted": {
+        "WHITE": 40629,
+        "UNDESIGNATED": 6175,
+        "BLACK OR AFRICAN AMERICAN": 8767,
+        "OTHER": 2546,
+        "ASIAN": 1954,
+        "TWO OR MORE RACES": 286,
+        "INDIAN AMERICAN OR ALASKA NATIVE": 230,
+        "NATIVE HAWAIIAN OR PACIFIC ISLANDER": 7
+      },
+      "race_cured": {
+        "WHITE": 1141,
+        "BLACK OR AFRICAN AMERICAN": 312,
+        "UNDESIGNATED": 194,
+        "OTHER": 66,
+        "ASIAN": 63,
+        "TWO OR MORE RACES": 11,
+        "INDIAN AMERICAN OR ALASKA NATIVE": 3
+      },
+      "gender": {
+        "F": 89986,
+        "M": 64804,
+        "U": 14500
+      },
+      "party": {
+        "UNA": 69273,
+        "DEM": 67658,
+        "REP": 31619,
+        "LIB": 595,
+        "GRE": 145
+      },
+      "age": {
+        "Age 18 - 25": 24043,
+        "Age 26 - 40": 27178,
+        "Age 41 - 65": 46553,
+        "Age Over 65": 71516
+      },
+      "ethnicity": {
+        "NOT HISPANIC OR NOT LATINO": 105051,
+        "UNDESIGNATED": 59269,
+        "HISPANIC OR LATINO": 4970
+      }
+    },
+    "raw_status_counts": {
+      "ACCEPTED": 2823886,
+      "": 32725,
+      "SPOILED-EV": 18866,
+      "ACCEPTED - EXCEPTION": 11846,
+      "SPOILED": 5359,
+      "ACCEPTED - CURED": 1790,
+      "CANCELLED": 4787,
+      "WITNESS INFO INCOMPLETE": 1255,
+      "RETURNED AFTER DEADLINE": 1468,
+      "PENDING CURE": 427,
+      "WRONG VOTER": 407,
+      "RETURNED UNDELIVERABLE": 420,
+      "SDR-FAILED VERIFICATION": 302,
+      "NOT VOTED": 790,
+      "ASSISTANT INFO INCOMPLETE": 27,
+      "CONFLICT": 94,
+      "AFFIDAVIT DECLINED": 2,
+      "NOT PROPERLY NOTARIZED": 11,
+      "DUPLICATE": 36,
+      "SIGNATURE DIFFERENT": 7,
+      "PHOTO ID CURABLE": 1,
+      "ID NOT PROVIDED": 3
+    }
+  },
+  "absentee_early_voting": {
+    "total_returned": 2735219,
+    "accepted": 2728826,
+    "curable": 0,
+    "cured": 0,
+    "rejected_or_spoiled": 0,
+    "pct_curable_of_returned": 0.0,
+    "sdr": {
+      "total_sdr_ballots": 49309,
+      "failed_verification": 302,
+      "cured": 0,
+      "pct_failed_of_sdr": 0.61
+    },
+    "by_county": [
+      {
+        "county_desc": "ALAMANCE",
+        "returned": 44449,
+        "accepted": 44402,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 999,
+        "sdr_failed": 6,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ALEXANDER",
+        "returned": 8533,
+        "accepted": 8527,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 93,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ALLEGHANY",
+        "returned": 3118,
+        "accepted": 3117,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 37,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ANSON",
+        "returned": 4479,
+        "accepted": 4422,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 96,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ASHE",
+        "returned": 6735,
+        "accepted": 6730,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 54,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "AVERY",
+        "returned": 3079,
+        "accepted": 3070,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 39,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BEAUFORT",
+        "returned": 12775,
+        "accepted": 12750,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 150,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BERTIE",
+        "returned": 4187,
+        "accepted": 4184,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 44,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BLADEN",
+        "returned": 6998,
+        "accepted": 6980,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 76,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BRUNSWICK",
+        "returned": 60071,
+        "accepted": 60043,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 634,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BUNCOMBE",
+        "returned": 97090,
+        "accepted": 97002,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1405,
+        "sdr_failed": 22,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "BURKE",
+        "returned": 19901,
+        "accepted": 19887,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 204,
+        "sdr_failed": 2,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CABARRUS",
+        "returned": 51008,
+        "accepted": 50650,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1016,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CALDWELL",
+        "returned": 18345,
+        "accepted": 18328,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 188,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CAMDEN",
+        "returned": 2498,
+        "accepted": 2493,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 21,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CARTERET",
+        "returned": 23424,
+        "accepted": 23399,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 270,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CASWELL",
+        "returned": 4979,
+        "accepted": 4971,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 79,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CATAWBA",
+        "returned": 39480,
+        "accepted": 39445,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 554,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHATHAM",
+        "returned": 32484,
+        "accepted": 32477,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 428,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHEROKEE",
+        "returned": 6734,
+        "accepted": 6731,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 42,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CHOWAN",
+        "returned": 4122,
+        "accepted": 4121,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 41,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CLAY",
+        "returned": 3622,
+        "accepted": 3618,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 24,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CLEVELAND",
+        "returned": 20459,
+        "accepted": 20412,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 291,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "COLUMBUS",
+        "returned": 9675,
+        "accepted": 9654,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 124,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CRAVEN",
+        "returned": 27543,
+        "accepted": 27488,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 305,
+        "sdr_failed": 6,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CUMBERLAND",
+        "returned": 60021,
+        "accepted": 59941,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1155,
+        "sdr_failed": 13,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "CURRITUCK",
+        "returned": 5596,
+        "accepted": 5584,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 64,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DARE",
+        "returned": 12218,
+        "accepted": 12216,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 85,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DAVIDSON",
+        "returned": 36560,
+        "accepted": 36545,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 542,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DAVIE",
+        "returned": 11150,
+        "accepted": 11141,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 134,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DUPLIN",
+        "returned": 8822,
+        "accepted": 8809,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 118,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "DURHAM",
+        "returned": 112999,
+        "accepted": 112787,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 3479,
+        "sdr_failed": 43,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "EDGECOMBE",
+        "returned": 12225,
+        "accepted": 12206,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 245,
+        "sdr_failed": 2,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "FORSYTH",
+        "returned": 104371,
+        "accepted": 104150,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 2330,
+        "sdr_failed": 29,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "FRANKLIN",
+        "returned": 22543,
+        "accepted": 22528,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 417,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GASTON",
+        "returned": 53519,
+        "accepted": 53436,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 912,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GATES",
+        "returned": 2225,
+        "accepted": 2225,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 22,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GRAHAM",
+        "returned": 2102,
+        "accepted": 2102,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 14,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GRANVILLE",
+        "returned": 17986,
+        "accepted": 17958,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 218,
+        "sdr_failed": 6,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GREENE",
+        "returned": 3797,
+        "accepted": 3795,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 72,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "GUILFORD",
+        "returned": 141928,
+        "accepted": 141667,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 3309,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HALIFAX",
+        "returned": 10928,
+        "accepted": 10916,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 139,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HARNETT",
+        "returned": 29121,
+        "accepted": 28846,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 742,
+        "sdr_failed": 8,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HAYWOOD",
+        "returned": 18504,
+        "accepted": 18490,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 186,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HENDERSON",
+        "returned": 39513,
+        "accepted": 39452,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 446,
+        "sdr_failed": 7,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HERTFORD",
+        "returned": 4585,
+        "accepted": 4579,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 81,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HOKE",
+        "returned": 10938,
+        "accepted": 10934,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 301,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "HYDE",
+        "returned": 819,
+        "accepted": 818,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 13,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "IREDELL",
+        "returned": 47024,
+        "accepted": 46995,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 604,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JACKSON",
+        "returned": 11194,
+        "accepted": 11181,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 564,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JOHNSTON",
+        "returned": 54371,
+        "accepted": 54281,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1046,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "JONES",
+        "returned": 2065,
+        "accepted": 2065,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 30,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LEE",
+        "returned": 14173,
+        "accepted": 14164,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 260,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LENOIR",
+        "returned": 13079,
+        "accepted": 12931,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 204,
+        "sdr_failed": 2,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "LINCOLN",
+        "returned": 25212,
+        "accepted": 25197,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 283,
+        "sdr_failed": 2,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MACON",
+        "returned": 10646,
+        "accepted": 10643,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 83,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MADISON",
+        "returned": 6861,
+        "accepted": 6856,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 138,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MARTIN",
+        "returned": 5142,
+        "accepted": 5134,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 62,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MCDOWELL",
+        "returned": 10646,
+        "accepted": 10635,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 140,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MECKLENBURG",
+        "returned": 290519,
+        "accepted": 288229,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 5974,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MITCHELL",
+        "returned": 4108,
+        "accepted": 4108,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 29,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MONTGOMERY",
+        "returned": 4790,
+        "accepted": 4789,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 55,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "MOORE",
+        "returned": 27014,
+        "accepted": 27001,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 315,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NASH",
+        "returned": 28286,
+        "accepted": 28218,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 415,
+        "sdr_failed": 11,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NEW HANOVER",
+        "returned": 67342,
+        "accepted": 67228,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1102,
+        "sdr_failed": 27,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "NORTHAMPTON",
+        "returned": 4166,
+        "accepted": 4148,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 43,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ONSLOW",
+        "returned": 31376,
+        "accepted": 31330,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 462,
+        "sdr_failed": 26,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ORANGE",
+        "returned": 52919,
+        "accepted": 52708,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1699,
+        "sdr_failed": 19,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PAMLICO",
+        "returned": 4009,
+        "accepted": 4005,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 55,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PASQUOTANK",
+        "returned": 9576,
+        "accepted": 9571,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 209,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PENDER",
+        "returned": 16866,
+        "accepted": 16854,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 244,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PERQUIMANS",
+        "returned": 3669,
+        "accepted": 3665,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 30,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PERSON",
+        "returned": 10133,
+        "accepted": 10128,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 146,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "PITT",
+        "returned": 40903,
+        "accepted": 40817,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 1359,
+        "sdr_failed": 5,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "POLK",
+        "returned": 6992,
+        "accepted": 6983,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 72,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RANDOLPH",
+        "returned": 29635,
+        "accepted": 29616,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 361,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RICHMOND",
+        "returned": 8229,
+        "accepted": 8181,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 133,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROBESON",
+        "returned": 16753,
+        "accepted": 16727,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 401,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROCKINGHAM",
+        "returned": 22745,
+        "accepted": 22709,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 291,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "ROWAN",
+        "returned": 28601,
+        "accepted": 28571,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 514,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "RUTHERFORD",
+        "returned": 13274,
+        "accepted": 13251,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 159,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SAMPSON",
+        "returned": 10378,
+        "accepted": 10362,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 146,
+        "sdr_failed": 2,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SCOTLAND",
+        "returned": 7111,
+        "accepted": 7110,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 109,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "STANLY",
+        "returned": 13532,
+        "accepted": 13522,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 168,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "STOKES",
+        "returned": 9901,
+        "accepted": 9899,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 127,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SURRY",
+        "returned": 15610,
+        "accepted": 15599,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 165,
+        "sdr_failed": 3,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "SWAIN",
+        "returned": 3198,
+        "accepted": 3186,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 62,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "TRANSYLVANIA",
+        "returned": 10897,
+        "accepted": 10892,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 85,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "TYRRELL",
+        "returned": 800,
+        "accepted": 795,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 34,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "UNION",
+        "returned": 65902,
+        "accepted": 65866,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 995,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "VANCE",
+        "returned": 10078,
+        "accepted": 10051,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 183,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WAKE",
+        "returned": 334617,
+        "accepted": 334096,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 5687,
+        "sdr_failed": 13,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WARREN",
+        "returned": 4989,
+        "accepted": 4979,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 84,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WASHINGTON",
+        "returned": 2862,
+        "accepted": 2861,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 23,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WATAUGA",
+        "returned": 16205,
+        "accepted": 16185,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 723,
+        "sdr_failed": 5,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WAYNE",
+        "returned": 26550,
+        "accepted": 26511,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 397,
+        "sdr_failed": 8,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WILKES",
+        "returned": 11119,
+        "accepted": 11117,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 124,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "WILSON",
+        "returned": 18520,
+        "accepted": 18487,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 331,
+        "sdr_failed": 4,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "YADKIN",
+        "returned": 6693,
+        "accepted": 6692,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 78,
+        "sdr_failed": 0,
+        "sdr_cured": 0
+      },
+      {
+        "county_desc": "YANCEY",
+        "returned": 5681,
+        "accepted": 5671,
+        "curable": 0,
+        "cured": 0,
+        "rejected": 0,
+        "sdr_total": 68,
+        "sdr_failed": 1,
+        "sdr_cured": 0
+      }
+    ],
+    "demographics": {
+      "race": {
+        "WHITE": 1804309,
+        "BLACK OR AFRICAN AMERICAN": 588250,
+        "UNDESIGNATED": 171968,
+        "OTHER": 95283,
+        "ASIAN": 45286,
+        "TWO OR MORE RACES": 10835,
+        "INDIAN AMERICAN OR ALASKA NATIVE": 12616,
+        "NATIVE HAWAIIAN OR PACIFIC ISLANDER": 279
+      },
+      "gender": {
+        "F": 1452504,
+        "M": 1126814,
+        "U": 155895
+      },
+      "party": {
+        "UNA": 957817,
+        "DEM": 1047938,
+        "REP": 720998,
+        "LIB": 7296,
+        "GRE": 1170
+      },
+      "age": {
+        "Age 18 - 25": 193981,
+        "Age 26 - 40": 408252,
+        "Age 41 - 65": 1104809,
+        "Age Over 65": 1028177
+      },
+      "ethnicity": {
+        "NOT HISPANIC OR NOT LATINO": 1890591,
+        "UNDESIGNATED": 749748,
+        "HISPANIC OR LATINO": 94880
+      }
+    }
+  },
+  "registration": {
+    "as_of": "11/03/2026",
+    "total": 7902361,
+    "by_county": [
+      {
+        "county_desc": "ALAMANCE",
+        "total": 122105
+      },
+      {
+        "county_desc": "ALEXANDER",
+        "total": 25850
+      },
+      {
+        "county_desc": "ALLEGHANY",
+        "total": 8260
+      },
+      {
+        "county_desc": "ANSON",
+        "total": 16056
+      },
+      {
+        "county_desc": "ASHE",
+        "total": 20893
+      },
+      {
+        "county_desc": "AVERY",
+        "total": 12484
+      },
+      {
+        "county_desc": "BEAUFORT",
+        "total": 34161
+      },
+      {
+        "county_desc": "BERTIE",
+        "total": 12828
+      },
+      {
+        "county_desc": "BLADEN",
+        "total": 23146
+      },
+      {
+        "county_desc": "BRUNSWICK",
+        "total": 152052
+      },
+      {
+        "county_desc": "BUNCOMBE",
+        "total": 221022
+      },
+      {
+        "county_desc": "BURKE",
+        "total": 60849
+      },
+      {
+        "county_desc": "CABARRUS",
+        "total": 164134
+      },
+      {
+        "county_desc": "CALDWELL",
+        "total": 56206
+      },
+      {
+        "county_desc": "CAMDEN",
+        "total": 8760
+      },
+      {
+        "county_desc": "CARTERET",
+        "total": 58226
+      },
+      {
+        "county_desc": "CASWELL",
+        "total": 15798
+      },
+      {
+        "county_desc": "CATAWBA",
+        "total": 120131
+      },
+      {
+        "county_desc": "CHATHAM",
+        "total": 65010
+      },
+      {
+        "county_desc": "CHEROKEE",
+        "total": 25116
+      },
+      {
+        "county_desc": "CHOWAN",
+        "total": 10365
+      },
+      {
+        "county_desc": "CLAY",
+        "total": 10298
+      },
+      {
+        "county_desc": "CLEVELAND",
+        "total": 69958
+      },
+      {
+        "county_desc": "COLUMBUS",
+        "total": 37543
+      },
+      {
+        "county_desc": "CRAVEN",
+        "total": 78117
+      },
+      {
+        "county_desc": "CUMBERLAND",
+        "total": 227659
+      },
+      {
+        "county_desc": "CURRITUCK",
+        "total": 25227
+      },
+      {
+        "county_desc": "DARE",
+        "total": 33016
+      },
+      {
+        "county_desc": "DAVIDSON",
+        "total": 123758
+      },
+      {
+        "county_desc": "DAVIE",
+        "total": 34026
+      },
+      {
+        "county_desc": "DUPLIN",
+        "total": 32729
+      },
+      {
+        "county_desc": "DURHAM",
+        "total": 254028
+      },
+      {
+        "county_desc": "EDGECOMBE",
+        "total": 36598
+      },
+      {
+        "county_desc": "FORSYTH",
+        "total": 278480
+      },
+      {
+        "county_desc": "FRANKLIN",
+        "total": 57763
+      },
+      {
+        "county_desc": "GASTON",
+        "total": 166747
+      },
+      {
+        "county_desc": "GATES",
+        "total": 8318
+      },
+      {
+        "county_desc": "GRAHAM",
+        "total": 6292
+      },
+      {
+        "county_desc": "GRANVILLE",
+        "total": 42187
+      },
+      {
+        "county_desc": "GREENE",
+        "total": 11103
+      },
+      {
+        "county_desc": "GUILFORD",
+        "total": 397837
+      },
+      {
+        "county_desc": "HALIFAX",
+        "total": 35633
+      },
+      {
+        "county_desc": "HARNETT",
+        "total": 97997
+      },
+      {
+        "county_desc": "HAYWOOD",
+        "total": 48728
+      },
+      {
+        "county_desc": "HENDERSON",
+        "total": 93226
+      },
+      {
+        "county_desc": "HERTFORD",
+        "total": 13758
+      },
+      {
+        "county_desc": "HOKE",
+        "total": 37921
+      },
+      {
+        "county_desc": "HYDE",
+        "total": 3045
+      },
+      {
+        "county_desc": "IREDELL",
+        "total": 151332
+      },
+      {
+        "county_desc": "JACKSON",
+        "total": 31476
+      },
+      {
+        "county_desc": "JOHNSTON",
+        "total": 173061
+      },
+      {
+        "county_desc": "JONES",
+        "total": 7120
+      },
+      {
+        "county_desc": "LEE",
+        "total": 42268
+      },
+      {
+        "county_desc": "LENOIR",
+        "total": 38502
+      },
+      {
+        "county_desc": "LINCOLN",
+        "total": 71027
+      },
+      {
+        "county_desc": "MACON",
+        "total": 29893
+      },
+      {
+        "county_desc": "MADISON",
+        "total": 17877
+      },
+      {
+        "county_desc": "MARTIN",
+        "total": 16750
+      },
+      {
+        "county_desc": "MCDOWELL",
+        "total": 31408
+      },
+      {
+        "county_desc": "MECKLENBURG",
+        "total": 851842
+      },
+      {
+        "county_desc": "MITCHELL",
+        "total": 11252
+      },
+      {
+        "county_desc": "MONTGOMERY",
+        "total": 17372
+      },
+      {
+        "county_desc": "MOORE",
+        "total": 82241
+      },
+      {
+        "county_desc": "NASH",
+        "total": 72441
+      },
+      {
+        "county_desc": "NEW HANOVER",
+        "total": 191126
+      },
+      {
+        "county_desc": "NORTHAMPTON",
+        "total": 12862
+      },
+      {
+        "county_desc": "ONSLOW",
+        "total": 137003
+      },
+      {
+        "county_desc": "ORANGE",
+        "total": 114330
+      },
+      {
+        "county_desc": "PAMLICO",
+        "total": 10421
+      },
+      {
+        "county_desc": "PASQUOTANK",
+        "total": 31803
+      },
+      {
+        "county_desc": "PENDER",
+        "total": 55154
+      },
+      {
+        "county_desc": "PERQUIMANS",
+        "total": 10795
+      },
+      {
+        "county_desc": "PERSON",
+        "total": 28472
+      },
+      {
+        "county_desc": "PITT",
+        "total": 128371
+      },
+      {
+        "county_desc": "POLK",
+        "total": 17516
+      },
+      {
+        "county_desc": "RANDOLPH",
+        "total": 99908
+      },
+      {
+        "county_desc": "RICHMOND",
+        "total": 28585
+      },
+      {
+        "county_desc": "ROBESON",
+        "total": 78286
+      },
+      {
+        "county_desc": "ROCKINGHAM",
+        "total": 64560
+      },
+      {
+        "county_desc": "ROWAN",
+        "total": 102913
+      },
+      {
+        "county_desc": "RUTHERFORD",
+        "total": 47546
+      },
+      {
+        "county_desc": "SAMPSON",
+        "total": 38924
+      },
+      {
+        "county_desc": "SCOTLAND",
+        "total": 22109
+      },
+      {
+        "county_desc": "STANLY",
+        "total": 47555
+      },
+      {
+        "county_desc": "STOKES",
+        "total": 33914
+      },
+      {
+        "county_desc": "SURRY",
+        "total": 48857
+      },
+      {
+        "county_desc": "SWAIN",
+        "total": 10206
+      },
+      {
+        "county_desc": "TRANSYLVANIA",
+        "total": 26904
+      },
+      {
+        "county_desc": "TYRRELL",
+        "total": 2385
+      },
+      {
+        "county_desc": "UNION",
+        "total": 186811
+      },
+      {
+        "county_desc": "VANCE",
+        "total": 28259
+      },
+      {
+        "county_desc": "WAKE",
+        "total": 869883
+      },
+      {
+        "county_desc": "WARREN",
+        "total": 13615
+      },
+      {
+        "county_desc": "WASHINGTON",
+        "total": 8219
+      },
+      {
+        "county_desc": "WATAUGA",
+        "total": 44820
+      },
+      {
+        "county_desc": "WAYNE",
+        "total": 77629
+      },
+      {
+        "county_desc": "WILKES",
+        "total": 45427
+      },
+      {
+        "county_desc": "WILSON",
+        "total": 55516
+      },
+      {
+        "county_desc": "YADKIN",
+        "total": 25798
+      },
+      {
+        "county_desc": "YANCEY",
+        "total": 14573
+      }
+    ],
+    "race": {
+      "ASIAN": 148497,
+      "BLACK OR AFRICAN AMERICAN": 1522373,
+      "INDIAN AMERICAN OR ALASKA NATIVE": 56073,
+      "NATIVE HAWAIIAN OR PACIFIC ISLANDER": 1215,
+      "OTHER": 372054,
+      "TWO OR MORE RACES": 36348,
+      "UNDESIGNATED": 775013,
+      "WHITE": 4990788
+    },
+    "ethnicity": {
+      "HISPANIC OR LATINO": 372358,
+      "NOT HISPANIC OR NOT LATINO": 4961734,
+      "UNDESIGNATED": 2568269
+    },
+    "age": {
+      "Age 18 - 25": 1030536,
+      "Age 26 - 40": 1983542,
+      "Age 41 - 65": 2992630,
+      "Age Over 65": 1895653
+    },
+    "party": {
+      "DEM": 2347537,
+      "GRE": 5064,
+      "LIB": 46702,
+      "REP": 2331513,
+      "UNA": 3171545
+    }
+  },
+  "vote_history": {
+    "as_of": "11/24/2026",
+    "total_voted": 4238931,
+    "methods": {
+      "ABS-MAIL": 108638,
+      "CURBSIDE": 21794,
+      "EARLYVOTE": 2617749,
+      "EV-CURB": 110332,
+      "IN-PERSON": 1345356,
+      "PROV": 17053,
+      "TRANSFER": 18009
+    },
+    "by_method": {
+      "early": 2728081,
+      "election_day": 1367150,
+      "mail": 108638,
+      "provisional_other": 35062
+    },
+    "race": {
+      "ASIAN": {
+        "early": 45255,
+        "election_day": 22754,
+        "mail": 3343,
+        "provisional_other": 617
+      },
+      "BLACK OR AFRICAN AMERICAN": {
+        "early": 588008,
+        "election_day": 212347,
+        "mail": 12633,
+        "provisional_other": 9527
+      },
+      "INDIAN AMERICAN OR ALASKA NATIVE": {
+        "early": 12611,
+        "election_day": 9744,
+        "mail": 295,
+        "provisional_other": 259
+      },
+      "NATIVE HAWAIIAN OR PACIFIC ISLANDER": {
+        "early": 276,
+        "election_day": 105,
+        "mail": 5,
+        "provisional_other": 14
+      },
+      "OTHER": {
+        "early": 95220,
+        "election_day": 56787,
+        "mail": 3543,
+        "provisional_other": 1981
+      },
+      "TWO OR MORE RACES": {
+        "early": 10808,
+        "election_day": 5017,
+        "mail": 557,
+        "provisional_other": 303
+      },
+      "UNDESIGNATED": {
+        "early": 171906,
+        "election_day": 91291,
+        "mail": 11661,
+        "provisional_other": 6879
+      },
+      "WHITE": {
+        "early": 1803997,
+        "election_day": 969105,
+        "mail": 76601,
+        "provisional_other": 15482
+      }
+    },
+    "ethnicity": {
+      "HISPANIC OR LATINO": {
+        "early": 94518,
+        "election_day": 56139,
+        "mail": 2917,
+        "provisional_other": 2566
+      },
+      "NOT HISPANIC OR NOT LATINO": {
+        "early": 1886305,
+        "election_day": 926905,
+        "mail": 68588,
+        "provisional_other": 17698
+      },
+      "UNDESIGNATED": {
+        "early": 747258,
+        "election_day": 384106,
+        "mail": 37133,
+        "provisional_other": 14798
+      }
+    },
+    "age": {
+      "Age 18 - 25": {
+        "early": 196629,
+        "election_day": 119767,
+        "mail": 13751,
+        "provisional_other": 7883
+      },
+      "Age 26 - 40": {
+        "early": 407817,
+        "election_day": 313398,
+        "mail": 16582,
+        "provisional_other": 13293
+      },
+      "Age 41 - 65": {
+        "early": 1107637,
+        "election_day": 635732,
+        "mail": 29915,
+        "provisional_other": 10692
+      },
+      "Age Over 65": {
+        "early": 1015998,
+        "election_day": 298253,
+        "mail": 48390,
+        "provisional_other": 3194
+      }
+    },
+    "party": {
+      "DEM": {
+        "early": 1044668,
+        "election_day": 359686,
+        "mail": 43905,
+        "provisional_other": 12007
+      },
+      "GRE": {
+        "early": 1164,
+        "election_day": 776,
+        "mail": 71,
+        "provisional_other": 36
+      },
+      "LIB": {
+        "early": 7275,
+        "election_day": 7483,
+        "mail": 324,
+        "provisional_other": 237
+      },
+      "REP": {
+        "early": 719777,
+        "election_day": 491608,
+        "mail": 20304,
+        "provisional_other": 7909
+      },
+      "UNA": {
+        "early": 955197,
+        "election_day": 507597,
+        "mail": 44034,
+        "provisional_other": 14873
+      }
+    }
+  },
+  "requested_ballots": {
+    "total_requested": 169290,
+    "by_race": {
+      "WHITE": 117276,
+      "BLACK or AFRICAN AMERICAN": 21406,
+      "UNDESIGNATED": 17840,
+      "OTHER": 6090,
+      "ASIAN": 5297,
+      "TWO or MORE RACES": 844,
+      "INDIAN AMERICAN or ALASKA NATIVE": 525,
+      "NATIVE HAWAIIAN or PACIFIC ISLANDER": 12
+    },
+    "by_gender": {
+      "FEMALE": 89986,
+      "MALE": 64804,
+      "UNDESIGNATED": 14500
+    },
+    "by_party": {
+      "UNAFFILIATED": 69273,
+      "DEMOCRATIC": 67658,
+      "REPUBLICAN": 31619,
+      "LIBERTARIAN": 595,
+      "GREEN": 145
+    },
+    "by_age": {
+      "Age 18 - 25": 24043,
+      "Age 26 - 40": 27178,
+      "Age 41 - 65": 46553,
+      "Age Over 65": 71516
+    },
+    "by_ethnicity": {
+      "HISPANIC or LATINO": 4970,
+      "NOT HISPANIC or NOT LATINO": 105051,
+      "UNDESIGNATED": 59269
+    },
+    "by_week": {
+      "1": 38,
+      "10": 634,
+      "11": 359,
+      "12": 320,
+      "13": 405,
+      "14": 358,
+      "15": 361,
+      "16": 277,
+      "17": 305,
+      "18": 224,
+      "19": 324,
+      "2": 511,
+      "20": 310,
+      "21": 303,
+      "22": 366,
+      "23": 489,
+      "24": 2077,
+      "25": 1974,
+      "26": 1160,
+      "27": 875,
+      "28": 764,
+      "29": 943,
+      "3": 1498,
+      "30": 1022,
+      "31": 1416,
+      "32": 1901,
+      "33": 2078,
+      "34": 4185,
+      "35": 8255,
+      "36": 10010,
+      "37": 11143,
+      "38": 16353,
+      "39": 12412,
+      "4": 1176,
+      "40": 13915,
+      "41": 25741,
+      "42": 19827,
+      "43": 14282,
+      "44": 2876,
+      "45": 878,
+      "46": 2,
+      "47": 1,
+      "48": 1,
+      "5": 1086,
+      "50": 1,
+      "53": 1,
+      "6": 1713,
+      "7": 1995,
+      "8": 1456,
+      "9": 689
+    },
+    "by_county": [
+      {
+        "county_name": "WAKE",
+        "requested": 29551
+      },
+      {
+        "county_name": "MECKLENBURG",
+        "requested": 21987
+      },
+      {
+        "county_name": "FORSYTH",
+        "requested": 7559
+      },
+      {
+        "county_name": "GUILFORD",
+        "requested": 7377
+      },
+      {
+        "county_name": "BUNCOMBE",
+        "requested": 7024
+      },
+      {
+        "county_name": "DURHAM",
+        "requested": 6927
+      },
+      {
+        "county_name": "NEW HANOVER",
+        "requested": 4996
+      },
+      {
+        "county_name": "BRUNSWICK",
+        "requested": 4584
+      },
+      {
+        "county_name": "ORANGE",
+        "requested": 4376
+      },
+      {
+        "county_name": "CUMBERLAND",
+        "requested": 3771
+      },
+      {
+        "county_name": "CABARRUS",
+        "requested": 3742
+      },
+      {
+        "county_name": "UNION",
+        "requested": 3550
+      },
+      {
+        "county_name": "JOHNSTON",
+        "requested": 3026
+      },
+      {
+        "county_name": "HENDERSON",
+        "requested": 2963
+      },
+      {
+        "county_name": "IREDELL",
+        "requested": 2959
+      },
+      {
+        "county_name": "GASTON",
+        "requested": 2804
+      },
+      {
+        "county_name": "ALAMANCE",
+        "requested": 2428
+      },
+      {
+        "county_name": "CHATHAM",
+        "requested": 2382
+      },
+      {
+        "county_name": "MOORE",
+        "requested": 2326
+      },
+      {
+        "county_name": "ONSLOW",
+        "requested": 2207
+      },
+      {
+        "county_name": "DAVIDSON",
+        "requested": 2118
+      },
+      {
+        "county_name": "CATAWBA",
+        "requested": 1939
+      },
+      {
+        "county_name": "HARNETT",
+        "requested": 1846
+      },
+      {
+        "county_name": "CRAVEN",
+        "requested": 1574
+      },
+      {
+        "county_name": "ROWAN",
+        "requested": 1506
+      },
+      {
+        "county_name": "PITT",
+        "requested": 1460
+      },
+      {
+        "county_name": "RANDOLPH",
+        "requested": 1324
+      },
+      {
+        "county_name": "FRANKLIN",
+        "requested": 1089
+      },
+      {
+        "county_name": "LINCOLN",
+        "requested": 1081
+      },
+      {
+        "county_name": "CARTERET",
+        "requested": 1035
+      },
+      {
+        "county_name": "WAYNE",
+        "requested": 994
+      },
+      {
+        "county_name": "HAYWOOD",
+        "requested": 959
+      },
+      {
+        "county_name": "PENDER",
+        "requested": 918
+      },
+      {
+        "county_name": "WATAUGA",
+        "requested": 895
+      },
+      {
+        "county_name": "BURKE",
+        "requested": 858
+      },
+      {
+        "county_name": "NASH",
+        "requested": 848
+      },
+      {
+        "county_name": "SURRY",
+        "requested": 844
+      },
+      {
+        "county_name": "CLEVELAND",
+        "requested": 832
+      },
+      {
+        "county_name": "DARE",
+        "requested": 776
+      },
+      {
+        "county_name": "CALDWELL",
+        "requested": 723
+      },
+      {
+        "county_name": "LEE",
+        "requested": 722
+      },
+      {
+        "county_name": "WILSON",
+        "requested": 721
+      },
+      {
+        "county_name": "ROCKINGHAM",
+        "requested": 697
+      },
+      {
+        "county_name": "GRANVILLE",
+        "requested": 677
+      },
+      {
+        "county_name": "MACON",
+        "requested": 670
+      },
+      {
+        "county_name": "WILKES",
+        "requested": 657
+      },
+      {
+        "county_name": "RUTHERFORD",
+        "requested": 634
+      },
+      {
+        "county_name": "TRANSYLVANIA",
+        "requested": 633
+      },
+      {
+        "county_name": "STANLY",
+        "requested": 618
+      },
+      {
+        "county_name": "JACKSON",
+        "requested": 558
+      },
+      {
+        "county_name": "DAVIE",
+        "requested": 538
+      },
+      {
+        "county_name": "PASQUOTANK",
+        "requested": 486
+      },
+      {
+        "county_name": "ROBESON",
+        "requested": 462
+      },
+      {
+        "county_name": "LENOIR",
+        "requested": 460
+      },
+      {
+        "county_name": "STOKES",
+        "requested": 453
+      },
+      {
+        "county_name": "MCDOWELL",
+        "requested": 429
+      },
+      {
+        "county_name": "HOKE",
+        "requested": 427
+      },
+      {
+        "county_name": "BEAUFORT",
+        "requested": 420
+      },
+      {
+        "county_name": "DUPLIN",
+        "requested": 388
+      },
+      {
+        "county_name": "CURRITUCK",
+        "requested": 378
+      },
+      {
+        "county_name": "CHEROKEE",
+        "requested": 376
+      },
+      {
+        "county_name": "PERSON",
+        "requested": 374
+      },
+      {
+        "county_name": "SAMPSON",
+        "requested": 359
+      },
+      {
+        "county_name": "VANCE",
+        "requested": 357
+      },
+      {
+        "county_name": "POLK",
+        "requested": 356
+      },
+      {
+        "county_name": "YADKIN",
+        "requested": 354
+      },
+      {
+        "county_name": "COLUMBUS",
+        "requested": 336
+      },
+      {
+        "county_name": "ASHE",
+        "requested": 336
+      },
+      {
+        "county_name": "YANCEY",
+        "requested": 320
+      },
+      {
+        "county_name": "HALIFAX",
+        "requested": 313
+      },
+      {
+        "county_name": "MADISON",
+        "requested": 309
+      },
+      {
+        "county_name": "EDGECOMBE",
+        "requested": 271
+      },
+      {
+        "county_name": "SCOTLAND",
+        "requested": 243
+      },
+      {
+        "county_name": "BLADEN",
+        "requested": 242
+      },
+      {
+        "county_name": "ALEXANDER",
+        "requested": 222
+      },
+      {
+        "county_name": "RICHMOND",
+        "requested": 207
+      },
+      {
+        "county_name": "MONTGOMERY",
+        "requested": 203
+      },
+      {
+        "county_name": "GREENE",
+        "requested": 197
+      },
+      {
+        "county_name": "CASWELL",
+        "requested": 187
+      },
+      {
+        "county_name": "WARREN",
+        "requested": 186
+      },
+      {
+        "county_name": "PAMLICO",
+        "requested": 186
+      },
+      {
+        "county_name": "MITCHELL",
+        "requested": 175
+      },
+      {
+        "county_name": "AVERY",
+        "requested": 173
+      },
+      {
+        "county_name": "MARTIN",
+        "requested": 152
+      },
+      {
+        "county_name": "CLAY",
+        "requested": 146
+      },
+      {
+        "county_name": "PERQUIMANS",
+        "requested": 144
+      },
+      {
+        "county_name": "HERTFORD",
+        "requested": 141
+      },
+      {
+        "county_name": "CHOWAN",
+        "requested": 139
+      },
+      {
+        "county_name": "ALLEGHANY",
+        "requested": 134
+      },
+      {
+        "county_name": "SWAIN",
+        "requested": 132
+      },
+      {
+        "county_name": "NORTHAMPTON",
+        "requested": 126
+      },
+      {
+        "county_name": "ANSON",
+        "requested": 116
+      },
+      {
+        "county_name": "GATES",
+        "requested": 98
+      },
+      {
+        "county_name": "CAMDEN",
+        "requested": 98
+      },
+      {
+        "county_name": "GRAHAM",
+        "requested": 94
+      },
+      {
+        "county_name": "BERTIE",
+        "requested": 93
+      },
+      {
+        "county_name": "JONES",
+        "requested": 77
+      },
+      {
+        "county_name": "WASHINGTON",
+        "requested": 62
+      },
+      {
+        "county_name": "HYDE",
+        "requested": 57
+      },
+      {
+        "county_name": "TYRRELL",
+        "requested": 13
+      }
+    ]
+  },
+  "provisional": {
+    "total": 36865,
+    "approved": 16503,
+    "not_counted": 17281,
+    "partial": 2919,
+    "pct_approved": 44.77,
+    "by_county": [
+      {
+        "county_name": "ALAMANCE",
+        "count": 721
+      },
+      {
+        "county_name": "ALEXANDER",
+        "count": 83
+      },
+      {
+        "county_name": "ALLEGHANY",
+        "count": 15
+      },
+      {
+        "county_name": "ANSON",
+        "count": 150
+      },
+      {
+        "county_name": "ASHE",
+        "count": 82
+      },
+      {
+        "county_name": "AVERY",
+        "count": 162
+      },
+      {
+        "county_name": "BEAUFORT",
+        "count": 171
+      },
+      {
+        "county_name": "BERTIE",
+        "count": 84
+      },
+      {
+        "county_name": "BLADEN",
+        "count": 116
+      },
+      {
+        "county_name": "BRUNSWICK",
+        "count": 502
+      },
+      {
+        "county_name": "BUNCOMBE",
+        "count": 912
+      },
+      {
+        "county_name": "BURKE",
+        "count": 137
+      },
+      {
+        "county_name": "CABARRUS",
+        "count": 1021
+      },
+      {
+        "county_name": "CALDWELL",
+        "count": 228
+      },
+      {
+        "county_name": "CAMDEN",
+        "count": 14
+      },
+      {
+        "county_name": "CARTERET",
+        "count": 257
+      },
+      {
+        "county_name": "CASWELL",
+        "count": 33
+      },
+      {
+        "county_name": "CATAWBA",
+        "count": 391
+      },
+      {
+        "county_name": "CHATHAM",
+        "count": 295
+      },
+      {
+        "county_name": "CHEROKEE",
+        "count": 23
+      },
+      {
+        "county_name": "CHOWAN",
+        "count": 45
+      },
+      {
+        "county_name": "CLAY",
+        "count": 29
+      },
+      {
+        "county_name": "CLEVELAND",
+        "count": 322
+      },
+      {
+        "county_name": "COLUMBUS",
+        "count": 110
+      },
+      {
+        "county_name": "CRAVEN",
+        "count": 334
+      },
+      {
+        "county_name": "CUMBERLAND",
+        "count": 1165
+      },
+      {
+        "county_name": "CURRITUCK",
+        "count": 127
+      },
+      {
+        "county_name": "DARE",
+        "count": 93
+      },
+      {
+        "county_name": "DAVIDSON",
+        "count": 612
+      },
+      {
+        "county_name": "DAVIE",
+        "count": 65
+      },
+      {
+        "county_name": "DUPLIN",
+        "count": 147
+      },
+      {
+        "county_name": "DURHAM",
+        "count": 2175
+      },
+      {
+        "county_name": "EDGECOMBE",
+        "count": 113
+      },
+      {
+        "county_name": "FORSYTH",
+        "count": 1931
+      },
+      {
+        "county_name": "FRANKLIN",
+        "count": 285
+      },
+      {
+        "county_name": "GASTON",
+        "count": 747
+      },
+      {
+        "county_name": "GATES",
+        "count": 49
+      },
+      {
+        "county_name": "GRAHAM",
+        "count": 41
+      },
+      {
+        "county_name": "GRANVILLE",
+        "count": 248
+      },
+      {
+        "county_name": "GREENE",
+        "count": 86
+      },
+      {
+        "county_name": "GUILFORD",
+        "count": 1577
+      },
+      {
+        "county_name": "HALIFAX",
+        "count": 98
+      },
+      {
+        "county_name": "HARNETT",
+        "count": 893
+      },
+      {
+        "county_name": "HAYWOOD",
+        "count": 46
+      },
+      {
+        "county_name": "HENDERSON",
+        "count": 116
+      },
+      {
+        "county_name": "HERTFORD",
+        "count": 96
+      },
+      {
+        "county_name": "HOKE",
+        "count": 164
+      },
+      {
+        "county_name": "HYDE",
+        "count": 21
+      },
+      {
+        "county_name": "IREDELL",
+        "count": 479
+      },
+      {
+        "county_name": "JACKSON",
+        "count": 262
+      },
+      {
+        "county_name": "JOHNSTON",
+        "count": 990
+      },
+      {
+        "county_name": "JONES",
+        "count": 37
+      },
+      {
+        "county_name": "LEE",
+        "count": 157
+      },
+      {
+        "county_name": "LENOIR",
+        "count": 251
+      },
+      {
+        "county_name": "LINCOLN",
+        "count": 249
+      },
+      {
+        "county_name": "MACON",
+        "count": 82
+      },
+      {
+        "county_name": "MADISON",
+        "count": 84
+      },
+      {
+        "county_name": "MARTIN",
+        "count": 73
+      },
+      {
+        "county_name": "MCDOWELL",
+        "count": 94
+      },
+      {
+        "county_name": "MECKLENBURG",
+        "count": 3137
+      },
+      {
+        "county_name": "MITCHELL",
+        "count": 32
+      },
+      {
+        "county_name": "MONTGOMERY",
+        "count": 80
+      },
+      {
+        "county_name": "MOORE",
+        "count": 408
+      },
+      {
+        "county_name": "NASH",
+        "count": 452
+      },
+      {
+        "county_name": "NEW HANOVER",
+        "count": 1025
+      },
+      {
+        "county_name": "NORTHAMPTON",
+        "count": 44
+      },
+      {
+        "county_name": "ONSLOW",
+        "count": 459
+      },
+      {
+        "county_name": "ORANGE",
+        "count": 610
+      },
+      {
+        "county_name": "PAMLICO",
+        "count": 59
+      },
+      {
+        "county_name": "PASQUOTANK",
+        "count": 206
+      },
+      {
+        "county_name": "PENDER",
+        "count": 259
+      },
+      {
+        "county_name": "PERQUIMANS",
+        "count": 39
+      },
+      {
+        "county_name": "PERSON",
+        "count": 105
+      },
+      {
+        "county_name": "PITT",
+        "count": 1107
+      },
+      {
+        "county_name": "POLK",
+        "count": 79
+      },
+      {
+        "county_name": "RANDOLPH",
+        "count": 370
+      },
+      {
+        "county_name": "RICHMOND",
+        "count": 146
+      },
+      {
+        "county_name": "ROBESON",
+        "count": 559
+      },
+      {
+        "county_name": "ROCKINGHAM",
+        "count": 340
+      },
+      {
+        "county_name": "ROWAN",
+        "count": 472
+      },
+      {
+        "county_name": "RUTHERFORD",
+        "count": 192
+      },
+      {
+        "county_name": "SAMPSON",
+        "count": 167
+      },
+      {
+        "county_name": "SCOTLAND",
+        "count": 131
+      },
+      {
+        "county_name": "STANLY",
+        "count": 270
+      },
+      {
+        "county_name": "STOKES",
+        "count": 62
+      },
+      {
+        "county_name": "SURRY",
+        "count": 244
+      },
+      {
+        "county_name": "SWAIN",
+        "count": 71
+      },
+      {
+        "county_name": "TRANSYLVANIA",
+        "count": 103
+      },
+      {
+        "county_name": "TYRRELL",
+        "count": 7
+      },
+      {
+        "county_name": "UNION",
+        "count": 803
+      },
+      {
+        "county_name": "VANCE",
+        "count": 128
+      },
+      {
+        "county_name": "WAKE",
+        "count": 3338
+      },
+      {
+        "county_name": "WARREN",
+        "count": 56
+      },
+      {
+        "county_name": "WASHINGTON",
+        "count": 36
+      },
+      {
+        "county_name": "WATAUGA",
+        "count": 344
+      },
+      {
+        "county_name": "WAYNE",
+        "count": 471
+      },
+      {
+        "county_name": "WILKES",
+        "count": 128
+      },
+      {
+        "county_name": "WILSON",
+        "count": 321
+      },
+      {
+        "county_name": "YADKIN",
+        "count": 58
+      },
+      {
+        "county_name": "YANCEY",
+        "count": 57
+      }
+    ],
+    "not_counted_reasons": {
+      "\u0000": 16503,
+      "NOT REGISTERED": 11774,
+      "VOTING OUT OF PRECINCT": 2757,
+      "REGISTRATION AFTER DEADLINE": 2075,
+      "REMOVED": 1345,
+      "ID NOT PROVIDED": 995,
+      "MOVED OUT OF COUNTY MORE THAN 30 DAYS": 387,
+      "OTHER": 271,
+      "PREVIOUSLY DENIED": 248,
+      "": 162,
+      "INELIGIBLE TO VOTE": 116,
+      "PROVISIONAL APPLICATION INCOMPLETE/ILLEGIBLE": 82,
+      "VOTER ALREADY VOTED": 79,
+      "NOT ELIGIBLE TO VOTE IN CURRENT ELECTION": 48,
+      "TRANSACTION CANCELLED": 10,
+      "BALLOT MISSING FROM ENVELOPE": 8,
+      "NON-MATCHING SIGNATURE": 3,
+      "WRONG PARTY BALLOT": 1,
+      "EXTENDED HOURS ORDER INVALIDATED": 1
+    },
+    "demographics": {
+      "race": {
+        "\u0000": 10844,
+        "W": 10807,
+        "B": 8409,
+        "U": 3812,
+        "O": 1661,
+        "A": 554,
+        "M": 448,
+        "I": 303,
+        "P": 27
+      },
+      "gender": {
+        "F": 14058,
+        "M": 11202,
+        "\u0000": 8721,
+        "U": 2884
+      },
+      "party": {
+        "DEM": 16113,
+        "UNA": 12729,
+        "REP": 7803,
+        "LIB": 184,
+        "GRE": 36
+      }
+    },
+    "raw_status_counts": {
+      "NOT COUNTED": 17281,
+      "APPROVED": 16503,
+      "PARTIAL": 2919,
+      "PENDING": 162
+    }
+  }
+}
