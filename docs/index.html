@@ -48,6 +48,10 @@ header{
 .tab-btn:hover{color:var(--ink);}
 .tab-btn.active{color:var(--ink);border-bottom-color:var(--ink);}
 .tab-panel{display:none;}
+dl.glossary{margin:0;display:grid;grid-template-columns:220px 1fr;gap:14px 24px;font-size:12px;line-height:1.6;}
+dl.glossary dt{font-weight:600;color:var(--ink);}
+dl.glossary dd{margin:0;color:var(--ink-2);}
+@media(max-width:700px){dl.glossary{grid-template-columns:1fr;gap:4px;}dl.glossary dd{margin-bottom:12px;}}
 .tab-panel.active{display:block;}
 
 /* county filter */
@@ -161,15 +165,98 @@ footer a{text-decoration:underline;}
 </header>
 
 <div class="tab-bar">
-  <button class="tab-btn active" data-tab="mail">Absentee by Mail</button>
+  <button class="tab-btn active" data-tab="narrative">Today's Narrative</button>
+  <button class="tab-btn" data-tab="mail">Absentee by Mail</button>
   <button class="tab-btn" data-tab="ev">In-Person Early Voting</button>
   <button class="tab-btn" data-tab="provisional">Provisional</button>
   <!-- MAP TAB — to remove: delete this line and the entire <div id="tab-map"> block below -->
   <button class="tab-btn" data-tab="map">County Map</button>
+  <button class="tab-btn" data-tab="recap">Who Voted How</button>
+  <button class="tab-btn" data-tab="glossary">Glossary</button>
+</div>
+
+<!-- ── NARRATIVE (placeholder) ──────────────────────────────── -->
+<div id="tab-narrative" class="tab-panel active">
+  <main>
+    <section class="section">
+      <div class="section-head"><h2>Today's narrative</h2><span class="section-note">daily toplines</span></div>
+      <div class="panel" id="narrative-body">
+        <!-- PLACEHOLDER: replace this block with the output of the daily narrative script. -->
+        <p style="font-size:14px;color:var(--ink-2);margin:0 0 10px"><strong>Daily toplines will appear here.</strong></p>
+        <p style="font-size:12px;color:var(--ink-2);margin:0">This page will summarize the day's key numbers in plain language, so you can see what changed without digging through the other tabs.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+
+<!-- ── WHO VOTED HOW (recap) ─────────────────────────────────── -->
+<div id="tab-recap" class="tab-panel">
+  <main>
+    <div class="panel" style="margin:16px 0 24px">
+      <p style="font-size:12px;color:var(--ink-2);margin:0;line-height:1.6" id="recap-note">No data yet. This tab fills in after the next data update.</p>
+    </div>
+      <section class="section">
+        <div class="section-head"><h2>By race</h2></div>
+        <div class="table-wrap"><table class="data-table" id="recap-race-table">
+          <thead><tr><th>Race</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>By ethnicity</h2></div>
+        <div class="table-wrap"><table class="data-table" id="recap-ethnicity-table">
+          <thead><tr><th>Ethnicity</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>By age group</h2></div>
+        <div class="table-wrap"><table class="data-table" id="recap-age-table">
+          <thead><tr><th>Age group</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>By party</h2></div>
+        <div class="table-wrap"><table class="data-table" id="recap-party-table">
+          <thead><tr><th>Party</th><th>Registered voters</th><th>Absentee by mail</th><th>In-person early</th><th>Election Day</th><th>Did not vote</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+  </main>
+</div>
+
+<!-- ── GLOSSARY ──────────────────────────────────────────────── -->
+<div id="tab-glossary" class="tab-panel">
+  <main>
+    <section class="section">
+      <div class="section-head"><h2>Glossary</h2><span class="section-note">what the terms on this dashboard mean</span></div>
+      <div class="panel">
+        <dl class="glossary">
+          <dt>Absentee by mail</dt><dd>A ballot a voter requested, received and returned by mail or drop-off. Shown separately from in-person early voting.</dd>
+          <dt>In-person early voting</dt><dd>Voting at an early voting site before Election Day. These voters are tracked separately from absentee by mail, even though NCSBE publishes both in the same absentee file.</dd>
+          <dt>Accepted</dt><dd>A returned ballot that was reviewed and will be counted. Includes cured ballots.</dd>
+          <dt>Curable</dt><dd>A returned ballot with a deficiency that the voter can still fix, so it is not yet counted.</dd>
+          <dt>Cure / Cured</dt><dd>Fixing a deficiency on a returned ballot so it can be counted. A cured ballot is one where that fix was completed and the ballot was accepted.</dd>
+          <dt>Rejected / Not accepted</dt><dd>A returned ballot that will not be counted.</dd>
+          <dt>Received, not counted</dt><dd>Ballots that came back but will not be counted. Includes ballots spoiled at the polls, affidavit issues, duplicates and late returns.</dd>
+          <dt>Outstanding</dt><dd>A ballot that has not been returned yet, or was returned with a curable deficiency still pending.</dd>
+          <dt>Spoiled EV</dt><dd>The State Board's election software (SEIMS) allows only one ballot per voter. If a voter requested an absentee ballot and then votes early in person, SEIMS records the early vote and automatically marks the absentee ballot "Spoiled EV." If that absentee ballot is later mailed back, it is flagged and not accepted, so the voter cannot vote twice.</dd>
+          <dt>Spoiled</dt><dd>A status county Boards of Elections apply manually when a ballot has to be cancelled so another can be issued. For example, the returned ballot had a problem that cannot be accepted, or the voter never received the original. Only one ballot can be active per voter, so the earlier one is spoiled first, and the office must enter a reason each time.</dd>
+          <dt>Provisional ballot</dt><dd>A ballot cast when a voter's eligibility cannot be confirmed at the polling place. It is counted only if election officials later confirm the voter was eligible.</dd>
+          <dt>Provisional: approved / not counted</dt><dd>Approved provisional ballots are counted. Not counted means officials could not confirm eligibility. Some provisional ballots are counted only in part.</dd>
+          <dt>SDR (same-day registration)</dt><dd>Registering and voting at the same time during early voting. NC verifies the new registration afterward.</dd>
+          <dt>SDR failed verification</dt><dd>A same-day registrant whose registration could not be verified. Their ballots are at risk of not being counted.</dd>
+          <dt>SEIMS</dt><dd>The Statewide Elections Information Management System, the software the State Board and county boards use to record voter and ballot status.</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
 </div>
 
 <!-- ── MAIL ──────────────────────────────────────────────────── -->
-<div id="tab-mail" class="tab-panel active">
+<div id="tab-mail" class="tab-panel">
   <div class="filter-bar">
     <label>Filter:</label>
     <select class="county-select" id="mail-county-filter"><option value="">Statewide</option></select>
@@ -577,23 +664,27 @@ const sortState={};
 function makeSortable(tableId){
   const table=document.getElementById(tableId);
   if(!table)return;
-  table.querySelectorAll('th[data-col]').forEach(th=>{
+  // Called after every render: reset to the default order, but only bind each header once
+  // (binding again would stack listeners, and clicks would cancel themselves out).
+  delete sortState[tableId];
+  table.querySelectorAll('thead th').forEach(h=>h.classList.remove('sorted-asc','sorted-desc'));
+  table.querySelectorAll('thead th').forEach(th=>{
+    if(th.dataset.sortBound)return;
+    th.dataset.sortBound='1';
+    th.style.cursor='pointer';
     th.addEventListener('click',()=>{
-      const col=th.dataset.col;
+      const col=String(th.cellIndex);
       const cur=sortState[tableId];
-      const asc=cur===col+'_asc';
-      const desc=cur===col+'_desc';
-      // first click = desc (biggest first), second click = asc, third = desc again
-      const newDir=asc?'desc':'asc';
+      const newDir=cur===col+'_asc'?'desc':'asc';
       sortState[tableId]=col+'_'+newDir;
-      table.querySelectorAll('th').forEach(h=>h.classList.remove('sorted-asc','sorted-desc'));
+      table.querySelectorAll('thead th').forEach(h=>h.classList.remove('sorted-asc','sorted-desc'));
       th.classList.add(newDir==='asc'?'sorted-asc':'sorted-desc');
       const tbody=table.querySelector('tbody');
       const rows=[...tbody.querySelectorAll('tr')];
+      const ai=th.cellIndex;
       rows.sort((a,b)=>{
-        const ai=th.cellIndex;
-        const av=(a.cells[ai]?.textContent||'').replace(/,/g,'').trim();
-        const bv=(b.cells[ai]?.textContent||'').replace(/,/g,'').trim();
+        const av=(a.cells[ai]?.textContent||'').replace(/[,%]/g,'').trim();
+        const bv=(b.cells[ai]?.textContent||'').replace(/[,%]/g,'').trim();
         const an=parseFloat(av),bn=parseFloat(bv);
         const cmp=isNaN(an)||isNaN(bn)?av.localeCompare(bv):an-bn;
         return newDir==='asc'?cmp:-cmp;
@@ -904,6 +995,7 @@ function renderMailTab(county){
     obTbody.innerHTML=obRows.map(r=>
       `<tr><td>${r.county}</td><td>${fmt(r.sent)}</td><td>${fmt(r.accepted)}</td><td>${fmt(r.spoiled_ev)}</td><td>${fmt(r.received_not_counted)}</td><td>${fmt(r.outstanding)}</td></tr>`
     ).join('')||'<tr><td colspan="6">No data yet.</td></tr>';
+    makeSortable('ob-county-table');
   }
 }
 
@@ -937,7 +1029,8 @@ function renderEVTab(county){
        ?`in ${county}`
        :`${pf(sdr.pct_failed_of_sdr)} of ${fmt(sdr.total_sdr_ballots)} same-day reg.`},
     {label:'SDR cured',value:fmt(isCounty?(cd?.sdr_cured||0):sdr.cured),cls:'teal',
-     sub:isCounty?`in ${county}`:null},
+     sub:isCounty?`in ${county}`:null,
+     note:'This reads 0 because NCSBE does not record a "cured" status for same-day registrations. A registrant who fails verification is listed as "SDR-failed verification," and if they fix it the status just changes to "Accepted." Counting cures would mean comparing daily files to see who moved from failed to accepted, which this dashboard does not do yet.'},
     {label:'EV accepted',value:fmt(accepted),cls:'teal'},
     (()=>{
       const ob=OB_DATA||{sent:162147,accepted:60046,spoiled_ev:11000,received_not_counted:2469,outstanding:99632,pct_spoiled_ev:6.79,by_county:[]};
@@ -1003,6 +1096,7 @@ function renderEVTab(county){
       siteTbody.innerHTML=sites.map(s=>
         `<tr><td>${s.site}</td><td>${fmt(s.returned)}</td></tr>`
       ).join('')||'<tr><td colspan="2">No site data yet.</td></tr>';
+      makeSortable('ev-sites-table');
     }
   } else {
     siteSec.style.display='none';
@@ -1130,6 +1224,7 @@ function renderProvTab(county){
         const appPct=r.count?(r.approved/r.count*100).toFixed(1)+'%':'—';
         return `<tr><td>${r.county_name}</td><td>${fmt(r.count)}</td><td>${fmt(r.approved)}</td><td>${appPct}</td><td style="font-size:12px">${topReason}</td></tr>`;
       }).join('')||'<tr><td colspan="5">No data yet.</td></tr>';
+      makeSortable('prov-county-table');
     }
     document.getElementById('prov-csv-btn').onclick=()=>{
       csvDownload((p.by_county||[]).map(r=>({
@@ -1180,6 +1275,39 @@ document.getElementById('prov-county-filter').addEventListener('change',function
   renderProvTab(this.value);
 });
 
+
+// ── WHO VOTED HOW ─────────────────────────────────────────────────────────────
+function renderRecapTab(latest){
+  const reg=latest.registration, voted=latest.recap_voted;
+  const note=document.getElementById('recap-note');
+  if(!reg||!voted){
+    note.innerHTML='<strong>No data yet.</strong> This tab needs the voter registration file and the absentee ballot file. It will fill in after the next data update.';
+    return;
+  }
+  note.innerHTML='Each row shows the share of <em>registered</em> voters in that group who voted a given way. '
+    +'Absentee by mail and in-person early voting count accepted ballots only. '
+    +'Election Day and Did not vote show "—" because the Election Day vote history file is not loaded yet. '
+    +'Registered voters are as of '+(reg.as_of||'Election Day')+'.';
+  const lc=new Set(['or','of']);
+  const pretty=k=>String(k).toLowerCase().split(' ').map((w,i)=>(i&&lc.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
+  const pctCell=(n,d)=>d?`${pf(n/d*100)} <span style="color:var(--ink-2);font-size:10px">(${fmt(n)})</span>`:'—';
+  const make=(id,group,labelFn)=>{
+    const tbody=document.querySelector('#recap-'+id+'-table tbody');
+    if(!tbody)return;
+    const regG=reg[group]||{}, mail=(voted.mail||{})[group]||{}, ev=(voted.early_voting||{})[group]||{};
+    const rows=Object.keys(regG).sort((a,b)=>regG[b]-regG[a]);
+    tbody.innerHTML=rows.map(k=>{
+      const d=regG[k]||0;
+      return `<tr><td>${labelFn?labelFn(k):pretty(k)}</td><td>${fmt(d)}</td><td>${pctCell(mail[k]||0,d)}</td><td>${pctCell(ev[k]||0,d)}</td><td>—</td><td>—</td></tr>`;
+    }).join('')||'<tr><td colspan="6">No data yet.</td></tr>';
+    makeSortable('recap-'+id+'-table');
+  };
+  make('race','race');
+  make('ethnicity','ethnicity');
+  make('age','age',k=>k.replace('Age Over 65','Age Over 65'));
+  make('party','party',k=>({DEM:'Democratic',REP:'Republican',UNA:'Unaffiliated',LIB:'Libertarian',GRE:'Green'})[k]||k);
+}
+
 // ── init ──────────────────────────────────────────────────────────────────────
 (async function init(){
   try{
@@ -1212,6 +1340,7 @@ document.getElementById('prov-county-filter').addEventListener('change',function
     REQ_DATA =latest.requested_ballots||null;
     OB_DATA  =latest.outstanding_ballots||null;
     window.latestData=latest; // expose for map tab
+    try{renderRecapTab(latest);}catch(e){console.error('recap',e);}
     try{TREND_DATA=await loadJSON('data/trend.json');}catch(e){TREND_DATA=[];}
 
     // populate county dropdowns
